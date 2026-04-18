@@ -1,0 +1,116 @@
+INFO  17:46:27,927 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:46:27,968 - #2 program
+INFO  17:46:27,968 - #45 T9
+INFO  17:46:27,968 - #22 enum
+INFO  17:46:27,969 - #45 X
+INFO  17:46:27,969 - #3 {
+INFO  17:46:27,969 - #45 A
+INFO  17:46:27,970 - #8 ,
+INFO  17:46:27,972 - #45 B
+INFO  17:46:27,972 - #4 }
+INFO  17:46:27,972 - #3 {
+INFO  17:46:27,973 - #25 void
+INFO  17:46:27,973 - #45 main
+INFO  17:46:27,973 - #23 (
+INFO  17:46:27,973 - #24 )
+INFO  17:46:27,974 - #3 {
+INFO  17:46:27,975 - #45 int
+INFO  17:46:27,975 - #45 k
+ERROR 17:46:27,975 - 
+Sintaksna greska na liniji 8
+INFO  17:46:27,975 - #6 ;
+INFO  17:46:27,975 - #45 k
+INFO  17:46:27,975 - #7 =
+INFO  17:46:27,976 - #45 X
+ERROR 17:46:27,976 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:46:27,977 - #43 .
+INFO  17:46:27,978 - #45 C
+INFO  17:46:27,978 - #6 ;
+INFO  17:46:27,980 - #4 }
+INFO  17:46:27,980 - #4 }
+INFO  17:46:27,984 - ProgramOk(
+  ProgramName(
+   T9
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         B
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssignError(
+            ) [DesignatorStatementAssignError]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             k
+            ) [DesignatorVar]
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesignator(
+                          DesignatorChain(
+                            DesignatorEnumName(
+                             X
+                            ) [DesignatorEnumName]
+                            DesignatorMoreDotIdent(
+                             C
+                            ) [DesignatorMoreDotIdent]
+                          ) [DesignatorChain]
+                        ) [FactorOptionsDesignator]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:46:27,984 - ===================================
+ERROR 17:46:27,990 - Ne postoji clan: C u rs.etf.pp1.symboltable.concepts.Obj@5606c0b na linij 9
+INFO  17:46:27,991 - ===================================
+INFO  17:46:27,991 - Parsiranje NIJE uspesno zavrseno

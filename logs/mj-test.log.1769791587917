@@ -1,0 +1,75 @@
+INFO  17:46:15,438 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:46:15,477 - #2 program
+INFO  17:46:15,478 - #45 T8
+INFO  17:46:15,478 - #22 enum
+INFO  17:46:15,480 - #45 X
+INFO  17:46:15,480 - #3 {
+INFO  17:46:15,480 - #45 A
+INFO  17:46:15,481 - #4 }
+INFO  17:46:15,482 - #22 enum
+INFO  17:46:15,484 - #45 X
+INFO  17:46:15,484 - #3 {
+INFO  17:46:15,484 - #45 B
+INFO  17:46:15,484 - #4 }
+INFO  17:46:15,484 - #3 {
+INFO  17:46:15,484 - #25 void
+INFO  17:46:15,484 - #45 main
+INFO  17:46:15,484 - #23 (
+INFO  17:46:15,484 - #24 )
+INFO  17:46:15,485 - #3 {
+INFO  17:46:15,485 - #4 }
+INFO  17:46:15,486 - #4 }
+INFO  17:46:15,488 - ProgramOk(
+  ProgramName(
+   T8
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEnum(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      EnumDeclList(
+        EnumStart(
+         X
+        ) [EnumStart]
+        EnumDeclIdentOnce(
+         A
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+      ) [EnumDeclList]
+    ) [ConstVarEnumDeclListEnum]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       B
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreEpsilon(
+      ) [EnumDeclIdentMoreEpsilon]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:46:15,488 - ===================================
+ERROR 17:46:15,496 - Enum vec postoji: X na linij 4
+INFO  17:46:15,496 - ===================================
+INFO  17:46:15,497 - Parsiranje NIJE uspesno zavrseno

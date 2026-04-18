@@ -1,0 +1,111 @@
+INFO  18:54:06,089 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:54:06,137 - #2 program
+INFO  18:54:06,137 - #45 Kaca
+INFO  18:54:06,137 - #5 const
+INFO  18:54:06,137 - #45 int
+INFO  18:54:06,138 - #45 pi
+INFO  18:54:06,138 - #7 =
+INFO  18:54:06,138 - #46 3
+INFO  18:54:06,138 - #6 ;
+INFO  18:54:06,139 - #45 int
+INFO  18:54:06,140 - #45 x
+INFO  18:54:06,140 - #8 ,
+INFO  18:54:06,141 - #45 y
+INFO  18:54:06,141 - #20 [
+INFO  18:54:06,141 - #21 ]
+INFO  18:54:06,141 - #6 ;
+INFO  18:54:06,142 - #3 {
+INFO  18:54:06,142 - #25 void
+INFO  18:54:06,143 - #45 main
+INFO  18:54:06,143 - #23 (
+INFO  18:54:06,143 - #24 )
+INFO  18:54:06,143 - #3 {
+INFO  18:54:06,144 - #32 print
+INFO  18:54:06,145 - #23 (
+INFO  18:54:06,145 - #46 1
+INFO  18:54:06,146 - #24 )
+INFO  18:54:06,151 - #6 ;
+INFO  18:54:06,152 - #4 }
+INFO  18:54:06,152 - #4 }
+INFO  18:54:06,158 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          ConstTypeNum(
+           3
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceVar(
+       x
+      ) [VarDeclIdentOnceVar]
+      VarDeclIdentMoreComma(
+        VarDeclIdentMoreEpsilon(
+        ) [VarDeclIdentMoreEpsilon]
+        VarDeclIdentOnceArray(
+         y
+        ) [VarDeclIdentOnceArray]
+      ) [VarDeclIdentMoreComma]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementPrint(
+          Expr(
+            ExprOptionsSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsNumber(
+                         1
+                        ) [FactorOptionsNumber]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprOptionsSimple]
+          ) [Expr]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  18:54:06,159 - ===================================
+INFO  18:54:06,167 - ===================================
+INFO  18:54:06,172 - Parsiranje je uspesno zavrseno

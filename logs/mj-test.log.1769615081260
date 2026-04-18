@@ -1,0 +1,140 @@
+INFO  16:37:33,951 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:37:33,993 - #2 program
+INFO  16:37:33,994 - #45 testRecoveryOK
+INFO  16:37:33,994 - #45 int
+INFO  16:37:33,996 - #45 a
+INFO  16:37:33,997 - #8 ,
+INFO  16:37:33,999 - #8 ,
+ERROR 16:37:33,999 - 
+Sintaksna greska na liniji 4
+INFO  16:37:33,999 - #45 b
+INFO  16:37:33,999 - #6 ;
+INFO  16:37:33,999 - #45 int
+ERROR 16:37:33,999 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  16:37:34,000 - #8 ,
+ERROR 16:37:34,000 - 
+Sintaksna greska na liniji 7
+INFO  16:37:34,000 - #45 c
+INFO  16:37:34,000 - #6 ;
+INFO  16:37:34,000 - #5 const
+INFO  16:37:34,000 - #45 int
+INFO  16:37:34,000 - #45 x
+ERROR 16:37:34,001 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  16:37:34,001 - #7 =
+INFO  16:37:34,001 - #6 ;
+ERROR 16:37:34,001 - 
+Sintaksna greska na liniji 10
+INFO  16:37:34,001 - #3 {
+INFO  16:37:34,001 - #25 void
+INFO  16:37:34,001 - #45 f
+ERROR 16:37:34,001 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  16:37:34,002 - #23 (
+INFO  16:37:34,002 - #45 int
+INFO  16:37:34,002 - #45 x
+INFO  16:37:34,002 - #8 ,
+INFO  16:37:34,002 - #8 ,
+ERROR 16:37:34,002 - 
+Sintaksna greska na liniji 15
+INFO  16:37:34,002 - #45 int
+INFO  16:37:34,002 - #45 y
+INFO  16:37:34,002 - #24 )
+ERROR 16:37:34,002 - Oporavak: greska u formalnim parametrima, preskacem do ',' ili ')'
+INFO  16:37:34,003 - #3 {
+INFO  16:37:34,004 - #45 a
+INFO  16:37:34,004 - #7 =
+INFO  16:37:34,004 - #6 ;
+ERROR 16:37:34,004 - 
+Sintaksna greska na liniji 18
+INFO  16:37:34,004 - #45 b
+INFO  16:37:34,004 - #7 =
+INFO  16:37:34,004 - #9 *
+INFO  16:37:34,004 - #6 ;
+INFO  16:37:34,004 - #45 c
+INFO  16:37:34,004 - #7 =
+INFO  16:37:34,004 - #46 1
+INFO  16:37:34,004 - #18 +
+INFO  16:37:34,005 - #6 ;
+INFO  16:37:34,005 - #26 if
+INFO  16:37:34,005 - #23 (
+INFO  16:37:34,005 - #45 x
+INFO  16:37:34,005 - #14 >
+INFO  16:37:34,005 - #24 )
+INFO  16:37:34,005 - #32 print
+INFO  16:37:34,005 - #23 (
+INFO  16:37:34,005 - #46 1
+INFO  16:37:34,005 - #24 )
+INFO  16:37:34,005 - #6 ;
+INFO  16:37:34,005 - #26 if
+INFO  16:37:34,005 - #23 (
+INFO  16:37:34,005 - #40 &&
+INFO  16:37:34,005 - #45 x
+INFO  16:37:34,005 - #24 )
+INFO  16:37:34,006 - #32 print
+INFO  16:37:34,006 - #23 (
+INFO  16:37:34,006 - #46 2
+INFO  16:37:34,006 - #24 )
+INFO  16:37:34,006 - #6 ;
+INFO  16:37:34,006 - #26 if
+INFO  16:37:34,006 - #23 (
+INFO  16:37:34,006 - #45 x
+INFO  16:37:34,006 - #12 ==
+INFO  16:37:34,006 - #46 1
+INFO  16:37:34,006 - #40 &&
+INFO  16:37:34,006 - #24 )
+INFO  16:37:34,006 - #32 print
+INFO  16:37:34,006 - #23 (
+INFO  16:37:34,006 - #46 3
+INFO  16:37:34,006 - #24 )
+INFO  16:37:34,006 - #6 ;
+INFO  16:37:34,006 - #26 if
+INFO  16:37:34,006 - #23 (
+INFO  16:37:34,006 - #45 x
+INFO  16:37:34,006 - #12 ==
+INFO  16:37:34,007 - #46 1
+INFO  16:37:34,007 - #24 )
+INFO  16:37:34,007 - #26 if
+INFO  16:37:34,007 - #23 (
+INFO  16:37:34,007 - #45 y
+INFO  16:37:34,007 - #12 ==
+INFO  16:37:34,007 - #46 2
+INFO  16:37:34,007 - #24 )
+INFO  16:37:34,007 - #32 print
+INFO  16:37:34,007 - #23 (
+INFO  16:37:34,007 - #46 4
+INFO  16:37:34,007 - #24 )
+INFO  16:37:34,007 - #6 ;
+INFO  16:37:34,008 - #27 else
+INFO  16:37:34,008 - #32 print
+INFO  16:37:34,008 - #23 (
+INFO  16:37:34,008 - #46 5
+INFO  16:37:34,008 - #24 )
+INFO  16:37:34,008 - #6 ;
+INFO  16:37:34,008 - #4 }
+INFO  16:37:34,008 - #25 void
+INFO  16:37:34,008 - #45 main
+INFO  16:37:34,008 - #23 (
+INFO  16:37:34,008 - #24 )
+INFO  16:37:34,008 - #3 {
+INFO  16:37:34,008 - #45 int
+INFO  16:37:34,008 - #45 i
+INFO  16:37:34,008 - #6 ;
+INFO  16:37:34,008 - #45 i
+INFO  16:37:34,008 - #7 =
+INFO  16:37:34,008 - #46 0
+INFO  16:37:34,008 - #6 ;
+INFO  16:37:34,008 - #26 if
+INFO  16:37:34,008 - #23 (
+INFO  16:37:34,009 - #45 i
+INFO  16:37:34,009 - #12 ==
+INFO  16:37:34,009 - #46 0
+INFO  16:37:34,009 - #24 )
+INFO  16:37:34,009 - #32 print
+INFO  16:37:34,009 - #23 (
+INFO  16:37:34,009 - #46 0
+INFO  16:37:34,009 - #24 )
+INFO  16:37:34,009 - #6 ;
+INFO  16:37:34,010 - #4 }
+INFO  16:37:34,010 - #4 }
+ERROR 16:37:34,010 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 43
+INFO  16:37:34,010 - Parsiranje NIJE uspesno zavrseno
+INFO  16:37:34,010 - Parsiranje NIJE uspesno zavrseno

@@ -1,0 +1,156 @@
+INFO  19:51:16,972 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:51:17,016 - #2 program
+INFO  19:51:17,016 - #45 Test
+INFO  19:51:17,016 - #3 {
+INFO  19:51:17,017 - #25 void
+INFO  19:51:17,017 - #45 main
+INFO  19:51:17,017 - #23 (
+INFO  19:51:17,018 - #24 )
+INFO  19:51:17,018 - #3 {
+INFO  19:51:17,019 - #32 print
+INFO  19:51:17,019 - #23 (
+INFO  19:51:17,019 - #45 ord
+INFO  19:51:17,020 - #23 (
+INFO  19:51:17,020 - #48 A
+INFO  19:51:17,020 - #24 )
+INFO  19:51:17,022 - #24 )
+INFO  19:51:17,022 - #6 ;
+INFO  19:51:17,023 - #32 print
+INFO  19:51:17,023 - #23 (
+INFO  19:51:17,023 - #45 chr
+INFO  19:51:17,023 - #23 (
+INFO  19:51:17,023 - #46 66
+INFO  19:51:17,023 - #24 )
+INFO  19:51:17,023 - #24 )
+INFO  19:51:17,023 - #6 ;
+INFO  19:51:17,023 - #4 }
+INFO  19:51:17,023 - #4 }
+INFO  19:51:17,027 - ProgramOk(
+  ProgramName(
+   Test
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementPrint(
+            Expr(
+              ExprOptionsSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesActPars(
+                            DesignatorVar(
+                             ord
+                            ) [DesignatorVar]
+                            ActParsOnceYes(
+                              ActPars(
+                                ExprListE(
+                                  Expr(
+                                    ExprOptionsSimple(
+                                      SimpleExprTerm(
+                                        AddopTermListE(
+                                          Term(
+                                            MulopFactorListE(
+                                              Factor(
+                                                UnaryEpsilon(
+                                                ) [UnaryEpsilon]
+                                                FactorOptionsChar(
+                                                 A
+                                                ) [FactorOptionsChar]
+                                              ) [Factor]
+                                            ) [MulopFactorListE]
+                                          ) [Term]
+                                        ) [AddopTermListE]
+                                      ) [SimpleExprTerm]
+                                    ) [ExprOptionsSimple]
+                                  ) [Expr]
+                                ) [ExprListE]
+                              ) [ActPars]
+                            ) [ActParsOnceYes]
+                          ) [FactorOptionsDesActPars]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprOptionsSimple]
+            ) [Expr]
+            NumberOnceEpsilon(
+            ) [NumberOnceEpsilon]
+          ) [StatementPrint]
+        ) [StatementListRec]
+        StatementPrint(
+          Expr(
+            ExprOptionsSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesActPars(
+                          DesignatorVar(
+                           chr
+                          ) [DesignatorVar]
+                          ActParsOnceYes(
+                            ActPars(
+                              ExprListE(
+                                Expr(
+                                  ExprOptionsSimple(
+                                    SimpleExprTerm(
+                                      AddopTermListE(
+                                        Term(
+                                          MulopFactorListE(
+                                            Factor(
+                                              UnaryEpsilon(
+                                              ) [UnaryEpsilon]
+                                              FactorOptionsNumber(
+                                               66
+                                              ) [FactorOptionsNumber]
+                                            ) [Factor]
+                                          ) [MulopFactorListE]
+                                        ) [Term]
+                                      ) [AddopTermListE]
+                                    ) [SimpleExprTerm]
+                                  ) [ExprOptionsSimple]
+                                ) [Expr]
+                              ) [ExprListE]
+                            ) [ActPars]
+                          ) [ActParsOnceYes]
+                        ) [FactorOptionsDesActPars]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprOptionsSimple]
+          ) [Expr]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  19:51:17,028 - ===================================
+INFO  19:51:17,035 - ===================================
+INFO  19:51:17,039 - Parsiranje je uspesno zavrseno

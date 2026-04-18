@@ -1,0 +1,321 @@
+INFO  15:18:33,112 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:18:33,183 - #2 program
+INFO  15:18:33,183 - #45 Kaca
+INFO  15:18:33,183 - #5 const
+INFO  15:18:33,184 - #45 int
+INFO  15:18:33,184 - #45 pi
+INFO  15:18:33,185 - #7 =
+INFO  15:18:33,185 - #46 5
+INFO  15:18:33,185 - #8 ,
+INFO  15:18:33,185 - #45 g
+INFO  15:18:33,186 - #7 =
+INFO  15:18:33,186 - #46 10
+INFO  15:18:33,186 - #6 ;
+INFO  15:18:33,187 - #45 int
+INFO  15:18:33,188 - #45 b
+INFO  15:18:33,188 - #8 ,
+INFO  15:18:33,192 - #45 m
+INFO  15:18:33,192 - #20 [
+INFO  15:18:33,192 - #21 ]
+INFO  15:18:33,192 - #6 ;
+INFO  15:18:33,193 - #5 const
+INFO  15:18:33,193 - #45 bool
+INFO  15:18:33,193 - #45 t
+INFO  15:18:33,193 - #7 =
+INFO  15:18:33,194 - #47 1
+INFO  15:18:33,194 - #6 ;
+INFO  15:18:33,194 - #3 {
+INFO  15:18:33,194 - #25 void
+INFO  15:18:33,194 - #45 main
+INFO  15:18:33,194 - #23 (
+INFO  15:18:33,194 - #24 )
+INFO  15:18:33,195 - #45 int
+INFO  15:18:33,196 - #45 a
+INFO  15:18:33,196 - #6 ;
+INFO  15:18:33,196 - #45 int
+INFO  15:18:33,196 - #45 b
+INFO  15:18:33,196 - #6 ;
+INFO  15:18:33,196 - #3 {
+INFO  15:18:33,196 - #45 a
+INFO  15:18:33,196 - #7 =
+INFO  15:18:33,196 - #45 b
+INFO  15:18:33,199 - #6 ;
+INFO  15:18:33,202 - #4 }
+INFO  15:18:33,203 - #45 int
+INFO  15:18:33,207 - #45 f
+INFO  15:18:33,208 - #23 (
+INFO  15:18:33,208 - #45 int
+INFO  15:18:33,208 - #45 m
+INFO  15:18:33,208 - #8 ,
+INFO  15:18:33,209 - #45 char
+INFO  15:18:33,209 - #45 gh
+INFO  15:18:33,209 - #20 [
+INFO  15:18:33,209 - #21 ]
+INFO  15:18:33,209 - #8 ,
+INFO  15:18:33,211 - #45 bool
+INFO  15:18:33,211 - #45 fp3
+INFO  15:18:33,211 - #24 )
+INFO  15:18:33,213 - #45 int
+INFO  15:18:33,213 - #45 a
+INFO  15:18:33,213 - #8 ,
+INFO  15:18:33,213 - #45 b
+INFO  15:18:33,214 - #20 [
+INFO  15:18:33,214 - #21 ]
+INFO  15:18:33,214 - #6 ;
+INFO  15:18:33,214 - #45 int
+INFO  15:18:33,214 - #45 x
+INFO  15:18:33,214 - #20 [
+INFO  15:18:33,214 - #21 ]
+INFO  15:18:33,214 - #8 ,
+INFO  15:18:33,214 - #45 y
+INFO  15:18:33,214 - #6 ;
+INFO  15:18:33,214 - #45 char
+INFO  15:18:33,214 - #45 eol
+INFO  15:18:33,214 - #6 ;
+INFO  15:18:33,214 - #3 {
+INFO  15:18:33,214 - #30 return
+INFO  15:18:33,214 - #47 1
+INFO  15:18:33,214 - #6 ;
+INFO  15:18:33,215 - #4 }
+INFO  15:18:33,215 - #4 }
+INFO  15:18:33,226 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListVar(
+      ConstVarEnumDeclListConst(
+        ConstVarEnumDeclListEpsilon(
+        ) [ConstVarEnumDeclListEpsilon]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            ConstTypeNum(
+             5
+            ) [ConstTypeNum]
+          ) [ConstDecl]
+          ConstDeclMoreIdent(
+           g
+            ConstTypeNum(
+             10
+            ) [ConstTypeNum]
+            ConstDeclMoreEpsilon(
+            ) [ConstDeclMoreEpsilon]
+          ) [ConstDeclMoreIdent]
+        ) [ConstDeclList]
+      ) [ConstVarEnumDeclListConst]
+      VarDeclListYes(
+        Type(
+         int
+        ) [Type]
+        VarDeclIdentOnceVar(
+         b
+        ) [VarDeclIdentOnceVar]
+        VarDeclIdentMoreComma(
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+          VarDeclIdentOnceArray(
+           m
+          ) [VarDeclIdentOnceArray]
+        ) [VarDeclIdentMoreComma]
+      ) [VarDeclListYes]
+    ) [ConstVarEnumDeclListVar]
+    ConstDeclList(
+      Type(
+       bool
+      ) [Type]
+      ConstDecl(
+       t
+        ConstTypeBool(
+         1
+        ) [ConstTypeBool]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameVoid(
+         main
+        ) [MethodRetAndNameVoid]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodRec(
+          VarDeclListForMethodRec(
+            VarDeclListForMethodEpsilon(
+            ) [VarDeclListForMethodEpsilon]
+            VarDeclListYes(
+              Type(
+               int
+              ) [Type]
+              VarDeclIdentOnceVar(
+               a
+              ) [VarDeclIdentOnceVar]
+              VarDeclIdentMoreEpsilon(
+              ) [VarDeclIdentMoreEpsilon]
+            ) [VarDeclListYes]
+          ) [VarDeclListForMethodRec]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceVar(
+             b
+            ) [VarDeclIdentOnceVar]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             b
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListYes(
+        FormParsYes(
+          Type(
+           int
+          ) [Type]
+          FormParsIdentOnceVar(
+           m
+          ) [FormParsIdentOnceVar]
+          FormParsIdentMoreComma(
+            Type(
+             char
+            ) [Type]
+           gh
+            SquareOnceTrue(
+            ) [SquareOnceTrue]
+            FormParsIdentMoreComma(
+              Type(
+               bool
+              ) [Type]
+             fp3
+              SquareOnceEpsilon(
+              ) [SquareOnceEpsilon]
+              FormParsIdentMoreEpsilon(
+              ) [FormParsIdentMoreEpsilon]
+            ) [FormParsIdentMoreComma]
+          ) [FormParsIdentMoreComma]
+        ) [FormParsYes]
+      ) [FormParsListYes]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodRec(
+          VarDeclListForMethodRec(
+            VarDeclListForMethodEpsilon(
+            ) [VarDeclListForMethodEpsilon]
+            VarDeclListYes(
+              Type(
+               int
+              ) [Type]
+              VarDeclIdentOnceVar(
+               a
+              ) [VarDeclIdentOnceVar]
+              VarDeclIdentMoreComma(
+                VarDeclIdentMoreEpsilon(
+                ) [VarDeclIdentMoreEpsilon]
+                VarDeclIdentOnceArray(
+                 b
+                ) [VarDeclIdentOnceArray]
+              ) [VarDeclIdentMoreComma]
+            ) [VarDeclListYes]
+          ) [VarDeclListForMethodRec]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceArray(
+             x
+            ) [VarDeclIdentOnceArray]
+            VarDeclIdentMoreComma(
+              VarDeclIdentMoreEpsilon(
+              ) [VarDeclIdentMoreEpsilon]
+              VarDeclIdentOnceVar(
+               y
+              ) [VarDeclIdentOnceVar]
+            ) [VarDeclIdentMoreComma]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        VarDeclListYes(
+          Type(
+           char
+          ) [Type]
+          VarDeclIdentOnceVar(
+           eol
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsBool(
+                         1
+                        ) [FactorOptionsBool]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  15:18:33,227 - ===================================
+INFO  15:18:33,236 - ===================================
+INFO  15:18:33,237 - Parsiranje je uspesno zavrseno

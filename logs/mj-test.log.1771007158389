@@ -1,0 +1,84 @@
+INFO  19:14:16,466 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:14:16,509 - #2 program
+INFO  19:14:16,509 - #45 Test
+INFO  19:14:16,509 - #3 {
+INFO  19:14:16,510 - #25 void
+INFO  19:14:16,510 - #45 main
+INFO  19:14:16,510 - #23 (
+INFO  19:14:16,510 - #24 )
+INFO  19:14:16,510 - #45 int
+INFO  19:14:16,512 - #45 m
+INFO  19:14:16,512 - #6 ;
+INFO  19:14:16,512 - #3 {
+INFO  19:14:16,512 - #45 m
+INFO  19:14:16,513 - #7 =
+INFO  19:14:16,513 - #19 -
+INFO  19:14:16,513 - #46 5
+INFO  19:14:16,513 - #6 ;
+INFO  19:14:16,515 - #4 }
+INFO  19:14:16,515 - #4 }
+INFO  19:14:16,520 - ProgramOk(
+  ProgramName(
+   Test
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           m
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             m
+            ) [DesignatorVar]
+            Expr(
+              ExprOptionsSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryMinus(
+                          ) [UnaryMinus]
+                          FactorOptionsNumber(
+                           5
+                          ) [FactorOptionsNumber]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprOptionsSimple]
+            ) [Expr]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  19:14:16,521 - ===================================
+INFO  19:14:16,527 - ===================================
+INFO  19:14:16,530 - Parsiranje je uspesno zavrseno

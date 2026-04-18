@@ -1,0 +1,120 @@
+INFO  16:41:26,788 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:41:26,969 - #2 program
+INFO  16:41:26,969 - #45 test302
+INFO  16:41:26,970 - #3 {
+INFO  16:41:26,972 - #45 int
+INFO  16:41:26,972 - #45 m
+INFO  16:41:26,974 - #23 (
+INFO  16:41:26,975 - #24 )
+INFO  16:41:26,977 - #3 {
+INFO  16:41:26,981 - #26 if
+INFO  16:41:26,983 - #23 (
+INFO  16:41:26,983 - #46 2
+INFO  16:41:26,986 - #14 >
+INFO  16:41:26,992 - #46 3
+INFO  16:41:26,995 - #24 )
+INFO  16:41:26,998 - #30 return
+INFO  16:41:26,998 - #46 1
+INFO  16:41:26,998 - #6 ;
+INFO  16:41:27,001 - #4 }
+INFO  16:41:27,005 - #4 }
+INFO  16:41:27,015 - ProgramOk(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       m
+      ) [MethodRetAndNameType]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementIf(
+          ConditionOk(
+            CondTermListE(
+              CondTerm(
+                CondFactListE(
+                  CondFactExprRelop(
+                    SimpleExprTerm(
+                      AddopTermListE(
+                        Term(
+                          MulopFactorListE(
+                            Factor(
+                              UnaryEpsilon(
+                              ) [UnaryEpsilon]
+                              FactorOptionsNumber(
+                               2
+                              ) [FactorOptionsNumber]
+                            ) [Factor]
+                          ) [MulopFactorListE]
+                        ) [Term]
+                      ) [AddopTermListE]
+                    ) [SimpleExprTerm]
+                    RelopGreater(
+                    ) [RelopGreater]
+                    SimpleExprTerm(
+                      AddopTermListE(
+                        Term(
+                          MulopFactorListE(
+                            Factor(
+                              UnaryEpsilon(
+                              ) [UnaryEpsilon]
+                              FactorOptionsNumber(
+                               3
+                              ) [FactorOptionsNumber]
+                            ) [Factor]
+                          ) [MulopFactorListE]
+                        ) [Term]
+                      ) [AddopTermListE]
+                    ) [SimpleExprTerm]
+                  ) [CondFactExprRelop]
+                ) [CondFactListE]
+              ) [CondTerm]
+            ) [CondTermListE]
+          ) [ConditionOk]
+          StatementReturn(
+            ExprOnceYes(
+              Expr(
+                ExprOptionsSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNumber(
+                             1
+                            ) [FactorOptionsNumber]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprOptionsSimple]
+              ) [Expr]
+            ) [ExprOnceYes]
+          ) [StatementReturn]
+          ElseOnceEpsilon(
+          ) [ElseOnceEpsilon]
+        ) [StatementIf]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  16:41:27,016 - ===================================
+ERROR 16:41:27,036 - Nema main metode u programu! na linij 3
+INFO  16:41:27,037 - ===================================
+INFO  16:41:27,038 - Parsiranje NIJE uspesno zavrseno

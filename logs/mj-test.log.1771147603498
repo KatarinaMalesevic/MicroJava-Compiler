@@ -1,0 +1,66 @@
+INFO  10:25:34,235 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  10:25:34,277 - #2 program
+INFO  10:25:34,277 - #45 Test1
+INFO  10:25:34,277 - #45 int
+INFO  10:25:34,278 - #45 a
+INFO  10:25:34,278 - #8 ,
+INFO  10:25:34,280 - #8 ,
+ERROR 10:25:34,280 - 
+Sintaksna greska na liniji 2
+INFO  10:25:34,280 - #45 b
+INFO  10:25:34,281 - #6 ;
+INFO  10:25:34,281 - #3 {
+ERROR 10:25:34,282 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  10:25:34,283 - #25 void
+INFO  10:25:34,283 - #45 main
+INFO  10:25:34,283 - #23 (
+INFO  10:25:34,283 - #24 )
+INFO  10:25:34,284 - #3 {
+INFO  10:25:34,284 - #4 }
+INFO  10:25:34,285 - #4 }
+INFO  10:25:34,288 - ProgramOk(
+  ProgramName(
+   Test1
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceVar(
+       a
+      ) [VarDeclIdentOnceVar]
+      VarDeclIdentMoreComma(
+        VarDeclIdentMoreComma(
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+          VarDeclIdentOnceError(
+          ) [VarDeclIdentOnceError]
+        ) [VarDeclIdentMoreComma]
+        VarDeclIdentOnceVar(
+         b
+        ) [VarDeclIdentOnceVar]
+      ) [VarDeclIdentMoreComma]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  10:25:34,289 - ===================================
+INFO  10:25:34,295 - ===================================
+INFO  10:25:34,296 - Parsiranje NIJE uspesno zavrseno

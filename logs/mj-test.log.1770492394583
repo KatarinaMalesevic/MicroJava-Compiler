@@ -1,0 +1,212 @@
+INFO  20:26:24,232 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:26:24,269 - #2 program
+INFO  20:26:24,270 - #45 T10
+INFO  20:26:24,270 - #3 {
+INFO  20:26:24,271 - #25 void
+INFO  20:26:24,271 - #45 main
+INFO  20:26:24,271 - #23 (
+INFO  20:26:24,271 - #24 )
+INFO  20:26:24,272 - #45 int
+INFO  20:26:24,272 - #45 x
+INFO  20:26:24,272 - #6 ;
+INFO  20:26:24,273 - #3 {
+INFO  20:26:24,273 - #45 x
+INFO  20:26:24,273 - #7 =
+INFO  20:26:24,273 - #23 (
+INFO  20:26:24,275 - #46 1
+INFO  20:26:24,275 - #12 ==
+INFO  20:26:24,277 - #46 1
+INFO  20:26:24,278 - #41 ?
+INFO  20:26:24,278 - #46 5
+INFO  20:26:24,278 - #36 :
+INFO  20:26:24,279 - #48 a
+INFO  20:26:24,279 - #24 )
+INFO  20:26:24,280 - #6 ;
+INFO  20:26:24,280 - #32 print
+INFO  20:26:24,280 - #23 (
+INFO  20:26:24,281 - #45 x
+INFO  20:26:24,281 - #24 )
+INFO  20:26:24,281 - #6 ;
+INFO  20:26:24,281 - #4 }
+INFO  20:26:24,281 - #4 }
+INFO  20:26:24,286 - ProgramOk(
+  ProgramName(
+   T10
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           x
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               x
+              ) [DesignatorVar]
+              Expr(
+                ExprOptionsSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsExpr(
+                              Expr(
+                                ExprOptionsTernary(
+                                  ConditionOk(
+                                    CondTermListE(
+                                      CondTerm(
+                                        CondFactListE(
+                                          CondFactExprRelop(
+                                            SimpleExprTerm(
+                                              AddopTermListE(
+                                                Term(
+                                                  MulopFactorListE(
+                                                    Factor(
+                                                      UnaryEpsilon(
+                                                      ) [UnaryEpsilon]
+                                                      FactorOptionsNumber(
+                                                       1
+                                                      ) [FactorOptionsNumber]
+                                                    ) [Factor]
+                                                  ) [MulopFactorListE]
+                                                ) [Term]
+                                              ) [AddopTermListE]
+                                            ) [SimpleExprTerm]
+                                            RelopEquals(
+                                            ) [RelopEquals]
+                                            SimpleExprTerm(
+                                              AddopTermListE(
+                                                Term(
+                                                  MulopFactorListE(
+                                                    Factor(
+                                                      UnaryEpsilon(
+                                                      ) [UnaryEpsilon]
+                                                      FactorOptionsNumber(
+                                                       1
+                                                      ) [FactorOptionsNumber]
+                                                    ) [Factor]
+                                                  ) [MulopFactorListE]
+                                                ) [Term]
+                                              ) [AddopTermListE]
+                                            ) [SimpleExprTerm]
+                                          ) [CondFactExprRelop]
+                                        ) [CondFactListE]
+                                      ) [CondTerm]
+                                    ) [CondTermListE]
+                                  ) [ConditionOk]
+                                  TernaryExpr1(
+                                    Expr(
+                                      ExprOptionsSimple(
+                                        SimpleExprTerm(
+                                          AddopTermListE(
+                                            Term(
+                                              MulopFactorListE(
+                                                Factor(
+                                                  UnaryEpsilon(
+                                                  ) [UnaryEpsilon]
+                                                  FactorOptionsNumber(
+                                                   5
+                                                  ) [FactorOptionsNumber]
+                                                ) [Factor]
+                                              ) [MulopFactorListE]
+                                            ) [Term]
+                                          ) [AddopTermListE]
+                                        ) [SimpleExprTerm]
+                                      ) [ExprOptionsSimple]
+                                    ) [Expr]
+                                  ) [TernaryExpr1]
+                                  TernaryExpr2(
+                                    Expr(
+                                      ExprOptionsSimple(
+                                        SimpleExprTerm(
+                                          AddopTermListE(
+                                            Term(
+                                              MulopFactorListE(
+                                                Factor(
+                                                  UnaryEpsilon(
+                                                  ) [UnaryEpsilon]
+                                                  FactorOptionsChar(
+                                                   a
+                                                  ) [FactorOptionsChar]
+                                                ) [Factor]
+                                              ) [MulopFactorListE]
+                                            ) [Term]
+                                          ) [AddopTermListE]
+                                        ) [SimpleExprTerm]
+                                      ) [ExprOptionsSimple]
+                                    ) [Expr]
+                                  ) [TernaryExpr2]
+                                ) [ExprOptionsTernary]
+                              ) [Expr]
+                            ) [FactorOptionsExpr]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprOptionsSimple]
+              ) [Expr]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementPrint(
+          Expr(
+            ExprOptionsSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesignator(
+                          DesignatorVar(
+                           x
+                          ) [DesignatorVar]
+                        ) [FactorOptionsDesignator]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprOptionsSimple]
+          ) [Expr]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  20:26:24,287 - ===================================
+ERROR 20:26:24,296 - Drugi i treci izraz ternarnog operatora nisu istog tipa na linij 8
+ERROR 20:26:24,296 - Neadekvatna dodela vrednosti u promenljivu x na linij 3
+INFO  20:26:24,297 - ===================================
+INFO  20:26:24,297 - Parsiranje NIJE uspesno zavrseno

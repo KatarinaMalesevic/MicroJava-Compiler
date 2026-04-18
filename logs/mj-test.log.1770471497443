@@ -1,0 +1,201 @@
+INFO  14:38:05,340 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:38:05,397 - #2 program
+INFO  14:38:05,397 - #45 Test4
+INFO  14:38:05,398 - #3 {
+INFO  14:38:05,398 - #25 void
+INFO  14:38:05,398 - #45 main
+INFO  14:38:05,398 - #23 (
+INFO  14:38:05,399 - #24 )
+INFO  14:38:05,399 - #45 int
+INFO  14:38:05,400 - #45 i
+INFO  14:38:05,400 - #6 ;
+INFO  14:38:05,401 - #3 {
+INFO  14:38:05,401 - #45 i
+INFO  14:38:05,401 - #7 =
+INFO  14:38:05,401 - #46 0
+INFO  14:38:05,402 - #6 ;
+INFO  14:38:05,405 - #34 for
+INFO  14:38:05,405 - #23 (
+INFO  14:38:05,405 - #6 ;
+INFO  14:38:05,406 - #45 i
+INFO  14:38:05,406 - #16 <
+INFO  14:38:05,406 - #46 4
+INFO  14:38:05,407 - #6 ;
+INFO  14:38:05,408 - #24 )
+INFO  14:38:05,409 - #3 {
+INFO  14:38:05,409 - #32 print
+INFO  14:38:05,409 - #23 (
+INFO  14:38:05,409 - #45 i
+INFO  14:38:05,410 - #24 )
+INFO  14:38:05,410 - #6 ;
+INFO  14:38:05,410 - #45 i
+INFO  14:38:05,410 - #37 ++
+INFO  14:38:05,410 - #6 ;
+INFO  14:38:05,410 - #4 }
+INFO  14:38:05,410 - #4 }
+INFO  14:38:05,411 - #4 }
+INFO  14:38:05,415 - ProgramOk(
+  ProgramName(
+   Test4
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           i
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               i
+              ) [DesignatorVar]
+              Expr(
+                ExprOptionsSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNumber(
+                             0
+                            ) [FactorOptionsNumber]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprOptionsSimple]
+              ) [Expr]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementFor(
+          DesignatorStatementOnceEpsilon(
+          ) [DesignatorStatementOnceEpsilon]
+          ForConditionStart(
+          ) [ForConditionStart]
+          ConditionOnceYes(
+            ConditionOk(
+              CondTermListE(
+                CondTerm(
+                  CondFactListE(
+                    CondFactExprRelop(
+                      SimpleExprTerm(
+                        AddopTermListE(
+                          Term(
+                            MulopFactorListE(
+                              Factor(
+                                UnaryEpsilon(
+                                ) [UnaryEpsilon]
+                                FactorOptionsDesignator(
+                                  DesignatorVar(
+                                   i
+                                  ) [DesignatorVar]
+                                ) [FactorOptionsDesignator]
+                              ) [Factor]
+                            ) [MulopFactorListE]
+                          ) [Term]
+                        ) [AddopTermListE]
+                      ) [SimpleExprTerm]
+                      RelopLess(
+                      ) [RelopLess]
+                      SimpleExprTerm(
+                        AddopTermListE(
+                          Term(
+                            MulopFactorListE(
+                              Factor(
+                                UnaryEpsilon(
+                                ) [UnaryEpsilon]
+                                FactorOptionsNumber(
+                                 4
+                                ) [FactorOptionsNumber]
+                              ) [Factor]
+                            ) [MulopFactorListE]
+                          ) [Term]
+                        ) [AddopTermListE]
+                      ) [SimpleExprTerm]
+                    ) [CondFactExprRelop]
+                  ) [CondFactListE]
+                ) [CondTerm]
+              ) [CondTermListE]
+            ) [ConditionOk]
+          ) [ConditionOnceYes]
+          ForUpdateStart(
+          ) [ForUpdateStart]
+          DesignatorStatementOnceEpsilon(
+          ) [DesignatorStatementOnceEpsilon]
+          ForBodyStart(
+          ) [ForBodyStart]
+          StatementS(
+            StatementListRec(
+              StatementListRec(
+                StatementListEpsilon(
+                ) [StatementListEpsilon]
+                StatementPrint(
+                  Expr(
+                    ExprOptionsSimple(
+                      SimpleExprTerm(
+                        AddopTermListE(
+                          Term(
+                            MulopFactorListE(
+                              Factor(
+                                UnaryEpsilon(
+                                ) [UnaryEpsilon]
+                                FactorOptionsDesignator(
+                                  DesignatorVar(
+                                   i
+                                  ) [DesignatorVar]
+                                ) [FactorOptionsDesignator]
+                              ) [Factor]
+                            ) [MulopFactorListE]
+                          ) [Term]
+                        ) [AddopTermListE]
+                      ) [SimpleExprTerm]
+                    ) [ExprOptionsSimple]
+                  ) [Expr]
+                  NumberOnceEpsilon(
+                  ) [NumberOnceEpsilon]
+                ) [StatementPrint]
+              ) [StatementListRec]
+              StatementDes(
+                DesignatorStatementInc(
+                  DesignatorVar(
+                   i
+                  ) [DesignatorVar]
+                ) [DesignatorStatementInc]
+              ) [StatementDes]
+            ) [StatementListRec]
+          ) [StatementS]
+        ) [StatementFor]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  14:38:05,415 - ===================================
+INFO  14:38:05,422 - ===================================
+INFO  14:38:05,426 - Parsiranje je uspesno zavrseno

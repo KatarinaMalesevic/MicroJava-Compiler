@@ -1,0 +1,74 @@
+INFO  17:46:06,584 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:46:06,642 - #2 program
+INFO  17:46:06,642 - #45 T7
+INFO  17:46:06,642 - #22 enum
+INFO  17:46:06,643 - #45 X
+INFO  17:46:06,644 - #3 {
+INFO  17:46:06,644 - #45 A
+INFO  17:46:06,645 - #8 ,
+INFO  17:46:06,646 - #45 B
+INFO  17:46:06,646 - #8 ,
+INFO  17:46:06,646 - #45 A
+INFO  17:46:06,646 - #4 }
+INFO  17:46:06,647 - #3 {
+INFO  17:46:06,647 - #25 void
+INFO  17:46:06,647 - #45 main
+INFO  17:46:06,647 - #23 (
+INFO  17:46:06,647 - #24 )
+INFO  17:46:06,648 - #3 {
+INFO  17:46:06,648 - #4 }
+INFO  17:46:06,648 - #4 }
+INFO  17:46:06,651 - ProgramOk(
+  ProgramName(
+   T7
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreComma(
+          EnumDeclIdentMoreEpsilon(
+          ) [EnumDeclIdentMoreEpsilon]
+          EnumDeclIdentOnce(
+           B
+            EnumEqualNumEpsilon(
+            ) [EnumEqualNumEpsilon]
+          ) [EnumDeclIdentOnce]
+        ) [EnumDeclIdentMoreComma]
+        EnumDeclIdentOnce(
+         A
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:46:06,651 - ===================================
+ERROR 17:46:06,658 - Enum konstanta vec postoji: A na linij 3
+INFO  17:46:06,658 - ===================================
+INFO  17:46:06,658 - Parsiranje NIJE uspesno zavrseno

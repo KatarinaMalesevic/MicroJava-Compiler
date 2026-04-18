@@ -1,0 +1,138 @@
+INFO  12:42:49,778 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:42:49,836 - #2 program
+INFO  12:42:49,836 - #45 Kaca
+INFO  12:42:49,836 - #5 const
+INFO  12:42:49,839 - #45 Kaca
+INFO  12:42:49,839 - #45 pi
+INFO  12:42:49,840 - #7 =
+INFO  12:42:49,840 - #46 3
+INFO  12:42:49,841 - #6 ;
+INFO  12:42:49,843 - #3 {
+INFO  12:42:49,844 - #25 void
+INFO  12:42:49,844 - #45 main
+INFO  12:42:49,844 - #23 (
+INFO  12:42:49,844 - #24 )
+INFO  12:42:49,845 - #3 {
+INFO  12:42:49,845 - #45 a
+INFO  12:42:49,846 - #7 =
+INFO  12:42:49,846 - #45 b
+INFO  12:42:49,846 - #6 ;
+INFO  12:42:49,849 - #4 }
+INFO  12:42:49,849 - #45 int
+INFO  12:42:49,850 - #45 f
+INFO  12:42:49,850 - #23 (
+INFO  12:42:49,850 - #24 )
+INFO  12:42:49,851 - #3 {
+INFO  12:42:49,851 - #30 return
+INFO  12:42:49,851 - #47 1
+INFO  12:42:49,851 - #6 ;
+INFO  12:42:49,851 - #4 }
+INFO  12:42:49,851 - #4 }
+INFO  12:42:49,857 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    ConstDeclList(
+      Type(
+       Kaca
+      ) [Type]
+      ConstDecl(
+       pi
+        ConstTypeNum(
+         3
+        ) [ConstTypeNum]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameVoid(
+         main
+        ) [MethodRetAndNameVoid]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             b
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsBool(
+                         1
+                        ) [FactorOptionsBool]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  12:42:49,857 - ===================================
+ERROR 12:42:49,867 - Neadekvatan tip podatka: Kaca na linij 3
+INFO  12:42:49,868 - ===================================
+INFO  12:42:49,868 - Parsiranje NIJE uspesno zavrseno

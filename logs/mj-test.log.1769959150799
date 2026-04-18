@@ -1,0 +1,230 @@
+INFO  16:18:12,303 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:18:12,342 - #2 program
+INFO  16:18:12,342 - #45 T9
+INFO  16:18:12,342 - #5 const
+INFO  16:18:12,343 - #45 int
+INFO  16:18:12,343 - #45 pi
+INFO  16:18:12,344 - #7 =
+INFO  16:18:12,344 - #46 3
+INFO  16:18:12,344 - #6 ;
+INFO  16:18:12,345 - #22 enum
+INFO  16:18:12,346 - #45 X
+INFO  16:18:12,346 - #3 {
+INFO  16:18:12,346 - #45 A
+INFO  16:18:12,347 - #8 ,
+INFO  16:18:12,350 - #45 B
+INFO  16:18:12,350 - #4 }
+INFO  16:18:12,351 - #3 {
+INFO  16:18:12,352 - #25 void
+INFO  16:18:12,352 - #45 main
+INFO  16:18:12,352 - #23 (
+INFO  16:18:12,353 - #24 )
+INFO  16:18:12,353 - #45 int
+INFO  16:18:12,354 - #45 k
+INFO  16:18:12,354 - #20 [
+INFO  16:18:12,354 - #21 ]
+INFO  16:18:12,354 - #6 ;
+INFO  16:18:12,355 - #45 int
+INFO  16:18:12,355 - #45 c
+INFO  16:18:12,355 - #6 ;
+INFO  16:18:12,355 - #45 int
+INFO  16:18:12,355 - #45 b
+INFO  16:18:12,355 - #6 ;
+INFO  16:18:12,355 - #3 {
+INFO  16:18:12,355 - #45 k
+INFO  16:18:12,356 - #7 =
+INFO  16:18:12,356 - #42 new
+INFO  16:18:12,357 - #45 int
+INFO  16:18:12,358 - #20 [
+INFO  16:18:12,358 - #46 5
+INFO  16:18:12,358 - #21 ]
+INFO  16:18:12,360 - #6 ;
+INFO  16:18:12,360 - #45 c
+INFO  16:18:12,360 - #7 =
+INFO  16:18:12,360 - #45 k
+INFO  16:18:12,360 - #43 .
+INFO  16:18:12,361 - #44 length
+INFO  16:18:12,361 - #6 ;
+INFO  16:18:12,362 - #4 }
+INFO  16:18:12,362 - #4 }
+INFO  16:18:12,367 - ProgramOk(
+  ProgramName(
+   T9
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          ConstTypeNum(
+           3
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         B
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodRec(
+          VarDeclListForMethodRec(
+            VarDeclListForMethodEpsilon(
+            ) [VarDeclListForMethodEpsilon]
+            VarDeclListYes(
+              Type(
+               int
+              ) [Type]
+              VarDeclIdentOnceArray(
+               k
+              ) [VarDeclIdentOnceArray]
+              VarDeclIdentMoreEpsilon(
+              ) [VarDeclIdentMoreEpsilon]
+            ) [VarDeclListYes]
+          ) [VarDeclListForMethodRec]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceVar(
+             c
+            ) [VarDeclIdentOnceVar]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           b
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               k
+              ) [DesignatorVar]
+              Expr(
+                ExprOptionsSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNew(
+                              Type(
+                               int
+                              ) [Type]
+                              Expr(
+                                ExprOptionsSimple(
+                                  SimpleExprTerm(
+                                    AddopTermListE(
+                                      Term(
+                                        MulopFactorListE(
+                                          Factor(
+                                            UnaryEpsilon(
+                                            ) [UnaryEpsilon]
+                                            FactorOptionsNumber(
+                                             5
+                                            ) [FactorOptionsNumber]
+                                          ) [Factor]
+                                        ) [MulopFactorListE]
+                                      ) [Term]
+                                    ) [AddopTermListE]
+                                  ) [SimpleExprTerm]
+                                ) [ExprOptionsSimple]
+                              ) [Expr]
+                            ) [FactorOptionsNew]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprOptionsSimple]
+              ) [Expr]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             c
+            ) [DesignatorVar]
+            Expr(
+              ExprOptionsSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorChain(
+                              DesignatorEnumOrArrayName(
+                               k
+                              ) [DesignatorEnumOrArrayName]
+                              DesignatorMoreDotLength(
+                              ) [DesignatorMoreDotLength]
+                            ) [DesignatorChain]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprOptionsSimple]
+            ) [Expr]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  16:18:12,367 - ===================================
+ERROR 16:18:12,374 - Nedozvoljen oblik designatora na linij 12
+INFO  16:18:12,375 - ===================================
+INFO  16:18:12,375 - Parsiranje NIJE uspesno zavrseno

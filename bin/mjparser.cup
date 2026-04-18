@@ -1,0 +1,466 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+parser code {:
+	
+	boolean greska; 
+	
+	Logger log = Logger.getLogger(getClass()); //jedinstveno ime za logger
+   
+  
+   
+   
+    // redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+     
+    //kad ne moze dalje da se nastavi parsiranje
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+  	
+  
+	
+	public void syntax_error(Symbol cur_token) {
+		greska=true;
+        report_error("\nSintaksna greska", cur_token);
+    }
+    
+   
+  
+  	//kad parser ne moze da se oporavi greska, prijavi gresku, zaustavi parsiranje
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+    	//report_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+         
+    }
+
+    public void report_error(String message, Object info) {
+    	greska=true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+    
+    
+     
+ 
+:}
+
+init with {:
+	greska = false;
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token(); //dohvatimo simbol od lexera, zbog debuga
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+terminal PROG, LBRACE, RBRACE, CONST, SEMICOLON, EQUAL, COMMA, MUL, DIV, MOD;
+terminal EQUALS, NOTEQUALS, GREATER, GREATEREQ, LESS, LESSEQ, PLUS, MINUS;
+terminal LSQUARE, RSQUARE, ENUM, LPAREN, RPAREN, VOID;
+terminal IF, ELSE, BREAK, CONTINUE, RETURN, READ, PRINT, SWITCH, FOR, CASE, COLON;
+terminal INC, DEC, OR, AND, QMARK, NEW, DOT, LENGTH;
+terminal String IDENT;
+terminal Integer NUMBER, BOOL;
+terminal Character CHAR;
+
+
+nonterminal Program, ConstVarEnumDeclList, MethodDeclList, ConstDeclList, VarDeclList, EnumDeclList,  ConstDecl, ConstType, ConstDeclMore;
+nonterminal VarDeclIdentOnce, VarDeclIdentMore, SquareOnce, EnumStart, EnumDeclIdentOnce, EnumDeclIdentMore; 
+nonterminal EnumEqualNum, MethodDecl, FormParsList, FormPars, FormParsIdentOnce, FormParsIdentMore;
+nonterminal VarDeclListForMethod, StatementList, Statement, ElseOnce;
+nonterminal  NumberOnce, SwitchCase, DesignatorStatementOnce, ConditionOnce;
+nonterminal ActParsOnce, ActPars, ExprList,  RelOpOnce;
+nonterminal Unary;
+nonterminal Mulop, Relop, Addop, Assignop, ProgramName;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj MethodRetAndName, DesignatorEnumArrayName;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct ExprOnce, CondTermList, CondTerm, CondFactList, CondFact, Condition;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor, FactorOptions, AddopTermList, Term, Type, Expr, ExprOptions, SimpleExpr, MulopFactorList;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator, DesignatorStatement, DesignatorArrayName, DesignatorMore, DesignatorEnumOrArrayName;
+nonterminal Else, CaseLabel, ForUpdateStart, ForConditionStart, ForBodyStart, SwitchStart ;
+nonterminal TernaryExpr1, TernaryExpr2;
+precedence left ELSE; 
+
+Program ::= (ProgramOk) PROG ProgramName ConstVarEnumDeclList LBRACE MethodDeclList RBRACE;
+
+Program ::= (ProgramError) error
+{:
+    parser.report_error("Oporavak: greska na nivou programa", null);
+    RESULT = new ProgramOk(
+        new ProgramName("error"),
+        new ConstVarEnumDeclListEpsilon(),
+        new MethodDeclListEpsilon()
+    );
+:};
+
+
+ProgramName ::= (ProgramName) IDENT;
+
+ConstVarEnumDeclList ::= (ConstVarEnumDeclListConst) ConstVarEnumDeclList ConstDeclList
+					 |	
+					 (ConstVarEnumDeclListVar) ConstVarEnumDeclList VarDeclList
+					 |
+					 (ConstVarEnumDeclListEnum) ConstVarEnumDeclList EnumDeclList
+					 |
+					 (ConstVarEnumDeclListEpsilon)
+					 ;
+
+
+ConstDeclList ::=(ConstDeclList) CONST Type ConstDecl ConstDeclMore SEMICOLON;
+
+ConstType ::= (ConstTypeNum) NUMBER
+			  |
+			  (ConstTypeChar) CHAR
+			  |
+			  (ConstTypeBool) BOOL
+			  ;
+
+ConstDecl ::= (ConstDecl) IDENT EQUAL ConstType
+			  ;
+			  
+ConstDeclMore ::= (ConstDeclMoreIdent)  COMMA IDENT EQUAL ConstType ConstDeclMore
+				  |
+				  (ConstDeclMoreEpsilon)
+				  ;
+				  
+VarDeclList ::= (VarDeclListYes) Type VarDeclIdentOnce VarDeclIdentMore SEMICOLON
+				|
+				(VarDeclListError) error SEMICOLON
+      {: parser.report_error(
+            "Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'",
+            null
+         ); :}
+				;
+VarDeclIdentOnce ::= (VarDeclIdentOnceVar) IDENT
+					 |
+					 (VarDeclIdentOnceArray) IDENT LSQUARE RSQUARE
+					 |
+					 (VarDeclIdentOnceError) error
+    {: 
+       parser.report_error(
+         "Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'", 
+         null
+       ); :}
+					 ;
+
+SquareOnce ::= (SquareOnceTrue) LSQUARE RSQUARE
+			   |
+			   (SquareOnceEpsilon)
+			   ;
+			   
+VarDeclIdentMore ::= (VarDeclIdentMoreComma) VarDeclIdentMore COMMA VarDeclIdentOnce
+					 |
+					 (VarDeclIdentMoreEpsilon)
+					 ;	
+					 
+EnumDeclList ::= (EnumDeclList) EnumStart EnumDeclIdentOnce EnumDeclIdentMore RBRACE;
+
+EnumStart ::= (EnumStart) ENUM IDENT LBRACE;
+
+EnumDeclIdentOnce ::= (EnumDeclIdentOnce) IDENT EnumEqualNum;
+
+EnumEqualNum ::= (EnumEqualNumTrue) EQUAL NUMBER
+				 | 
+				 (EnumEqualNumEpsilon)
+				 ;
+
+EnumDeclIdentMore ::= (EnumDeclIdentMoreComma) EnumDeclIdentMore COMMA EnumDeclIdentOnce
+					  |
+					  (EnumDeclIdentMoreEpsilon)
+					  ;
+					  
+			   
+Type ::= (Type) IDENT;
+
+MethodDeclList ::= (MethodDeclListRec) MethodDeclList MethodDecl
+				   |
+				   (MethodDeclListEpsilon)
+				   ;
+				   
+MethodDecl ::= (MethodDecl) MethodRetAndName LPAREN FormParsList RPAREN VarDeclListForMethod LBRACE StatementList RBRACE
+			   
+			   ;
+
+MethodRetAndName ::= (MethodRetAndNameType) Type IDENT
+					 |
+					 (MethodRetAndNameVoid) VOID IDENT
+					 ;
+
+FormParsList ::= (FormParsListYes) FormPars
+				 | 
+				 (FormParsListEpsilon)
+				 |
+				 (FormParsListRecover) error
+    {: parser.report_error("Oporavak: greska u formalnim parametrima, preskacem do ')'", null);
+      
+    :}
+				 ;
+				 
+FormPars ::= (FormParsYes) Type FormParsIdentOnce FormParsIdentMore
+			;
+
+FormParsIdentOnce ::= (FormParsIdentOnceVar) IDENT 
+					  |
+					  (FormParsIdentOnceArray) IDENT LSQUARE RSQUARE
+					  |
+					  (FormParsIdentOnceError) error
+      {: parser.report_error(
+            "Oporavak: greska u formalnim parametrima, preskacem do ',' ili ')'",
+            null
+         ); :}
+					  ;
+
+FormParsIdentMore ::= (FormParsIdentMoreComma) COMMA Type IDENT SquareOnce FormParsIdentMore
+					  |
+					  (FormParsIdentMoreEpsilon)
+					  ;
+
+
+VarDeclListForMethod ::= (VarDeclListForMethodRec) VarDeclListForMethod VarDeclList
+						 |
+						 (VarDeclListForMethodEpsilon)
+						 ;
+
+StatementList ::= (StatementListRec) StatementList Statement
+				  |
+				  (StatementListEpsilon)
+				  | (StatementListRecover) StatementList:list error
+      {:
+         parser.report_error(
+           "Oporavak: greska u bloku naredbi, preskacem do '}'",
+           null
+         );
+         RESULT = list;
+      :}
+				   ;
+				  
+Statement ::= (StatementDes) DesignatorStatement SEMICOLON
+			  |
+			  (StatementIf) IF LPAREN Condition RPAREN Statement ElseOnce
+			  |
+			  (StatementBreak) BREAK SEMICOLON
+			  |
+			  (StatementContinue) CONTINUE SEMICOLON
+			  |
+			  (StatementReturn) RETURN ExprOnce SEMICOLON
+			  |
+			  (StatementRead) READ LPAREN Designator RPAREN SEMICOLON
+			  |
+			  (StatementPrint) PRINT LPAREN Expr NumberOnce RPAREN SEMICOLON
+			  |
+			  (StatementSwitch) SWITCH LPAREN Expr RPAREN SwitchStart LBRACE SwitchCase RBRACE
+			  |
+			  (StatementFor) FOR LPAREN DesignatorStatementOnce SEMICOLON ForConditionStart ConditionOnce SEMICOLON ForUpdateStart DesignatorStatementOnce RPAREN ForBodyStart Statement
+			  |
+			  (StatementS) LBRACE StatementList RBRACE
+			  
+			  ;
+			  
+ElseOnce ::= (ElseOnceYes) Else Statement
+			 |
+			 (ElseOnceEpsilon)
+			 ;
+Else ::= (Else) ELSE;
+
+ExprOnce ::= (ExprOnceYes) Expr
+			 |
+			 (ExprOnceEpsilon)
+			 ;
+NumberOnce ::= (NumberOnceYes) COMMA NUMBER
+			   |
+			   (NumberOnceEpsilon)
+			   ;
+			   
+SwitchCase ::= (SwitchCaseYes) SwitchCase CaseLabel StatementList
+			   |
+			   (SwitchCaseEpsilon)
+			   ;
+SwitchStart ::= (SwitchStart);		 
+ForBodyStart ::= (ForBodyStart);	   
+CaseLabel ::= (CaseLabel) CASE NUMBER COLON;
+ForUpdateStart ::= (ForUpdateStart);
+ForConditionStart ::= (ForConditionStart);
+
+DesignatorStatementOnce ::= (DesignatorStatementOnceYes) DesignatorStatement
+			   				|
+			   				(DesignatorStatementOnceEpsilon)
+			   				;
+			   				
+ConditionOnce ::= (ConditionOnceYes) Condition
+			   |
+			   (ConditionOnceEpsilon)
+			   ;
+			   
+DesignatorStatement ::= (DesignatorStatementAssign) Designator EQUAL Expr
+						
+						| (DesignatorStatementAssignError) error
+      {: parser.report_error(
+           "Oporavak: greska u dodeli, preskacem do ';'",
+           null
+         );
+         RESULT = null; :}
+         |
+						(DesignatorStatementActPar) Designator LPAREN ActParsOnce RPAREN
+						|
+						(DesignatorStatementInc) Designator INC
+						|
+						(DesignatorStatementDec) Designator DEC
+						;
+ActParsOnce ::= (ActParsOnceYes) ActPars
+				|
+				(ActParsOnceEpsilon)
+				;
+ActPars ::= (ActPars) ExprList;
+
+ExprList ::= (ExprListYes) ExprList COMMA Expr
+			 |
+			 (ExprListE) Expr
+			 ;
+
+Condition ::= (ConditionOk) CondTermList
+			  | (ConditionError) error
+      {: parser.report_error(
+           "Oporavak: greska u if uslovu, preskacem do ')'",
+           null
+         );
+         RESULT = null; :}
+    ;
+
+CondTermList ::= (CondTermListMore) CondTermList OR CondTerm
+				 |
+				 (CondTermListE) CondTerm
+				 ;
+
+CondTerm ::= (CondTerm) CondFactList;
+
+CondFactList ::= (CondFactListMore) CondFactList AND CondFact
+				 |
+				 (CondFactListE) CondFact
+				 ;
+
+CondFact ::= (CondFactExpr) SimpleExpr
+			 |
+			 (CondFactExprRelop) SimpleExpr Relop SimpleExpr
+			 ;
+
+RelOpOnce ::= (RelOpOnceYes) Relop Expr
+			  |
+			  (RelOpOnceEpsilon)
+			  ;
+			  
+Expr ::= (Expr) ExprOptions;
+
+ExprOptions ::= (ExprOptionsSimple) SimpleExpr
+       | (ExprOptionsTernary) Condition QMARK TernaryExpr1 COLON TernaryExpr2
+       | (ExprOptionsError) error
+      {:
+         parser.report_error(
+           "Oporavak: greska u dodeli, preskacem do ';'",
+           null
+         );
+         RESULT = null;
+      :}
+       ;
+
+TernaryExpr1 ::= (TernaryExpr1) Expr;
+TernaryExpr2 ::= (TernaryExpr2) Expr;
+SimpleExpr ::= (SimpleExprTerm) AddopTermList;
+
+
+AddopTermList ::= (AddopTermListYes) AddopTermList Addop Term
+				  |
+				  (AddopTermListE) Term
+				  ;
+Term ::= (Term) MulopFactorList;
+
+MulopFactorList ::= (MulopFactorListMulop) MulopFactorList Mulop Factor
+				    |
+				    (MulopFactorListE) Factor
+				    ;
+				    
+Factor ::= (Factor) Unary FactorOptions;
+
+Unary ::= (UnaryMinus) MINUS
+		  | 
+		  (UnaryEpsilon)
+		  ;
+
+FactorOptions ::= (FactorOptionsDesignator) Designator
+				  |
+				  (FactorOptionsDesActPars) Designator LPAREN ActParsOnce RPAREN
+				  |
+				  (FactorOptionsNumber) NUMBER
+				  |
+				  (FactorOptionsChar) CHAR
+				  |
+				  (FactorOptionsBool) BOOL
+				  |
+				  (FactorOptionsNew) NEW Type LSQUARE Expr RSQUARE
+				  |
+				  (FactorOptionsExpr) LPAREN Expr RPAREN
+				  ;
+				  
+Designator ::= (DesignatorVar) IDENT
+    		   | 
+    		   (DesignatorElem) DesignatorArrayName LSQUARE Expr RSQUARE
+    		   | 
+    		   (DesignatorChain) DesignatorEnumOrArrayName DesignatorMore
+    		   | 
+    		   (DesignatorChainElem) DesignatorArrayName LSQUARE Expr RSQUARE DesignatorMore
+   			   ;
+   			   
+DesignatorMore ::=(DesignatorMoreDotIdent) DOT IDENT
+    			  | 
+                  (DesignatorMoreDotLength) DOT LENGTH
+    			  | 
+    			  (DesignatorMoreElem) DOT DesignatorEnumArrayName LSQUARE Expr RSQUARE
+    			  | 
+    			  (DesignatorMoreRec) DesignatorMore DOT IDENT
+    			  | 
+    			  (DesignatorMoreRecLength) DesignatorMore DOT LENGTH
+    			  | 
+    			  (DesignatorMoreRecElem) DesignatorMore DOT DesignatorEnumArrayName LSQUARE Expr RSQUARE
+    			  ;
+
+DesignatorArrayName ::= (DesignatorArrayName) IDENT;
+DesignatorEnumOrArrayName ::= (DesignatorEnumOrArrayName) IDENT;
+DesignatorEnumArrayName ::= (DesignatorEnumArrayName) IDENT;
+
+
+Assignop ::= (Assignop) EQUAL;
+
+
+Addop ::= (AddopPlus) PLUS
+		  |
+		  (AddopMinus) MINUS
+		  ;
+
+
+Relop ::= (RelopEquals) EQUALS
+		  |
+		  (RelopNotEquals) NOTEQUALS
+		  |
+		  (RelopGreater) GREATER
+		  |
+		  (RelopGreaterEq) GREATEREQ
+		  |
+		  (RelopLess) LESS
+		  |
+		  (RelopLessEq) LESSEQ
+		  ;
+
+
+Mulop ::= (MulopMul) MUL
+		  |
+		  (MulopDiv) DIV
+		  |
+		  (MulopMod) MOD
+		  ;

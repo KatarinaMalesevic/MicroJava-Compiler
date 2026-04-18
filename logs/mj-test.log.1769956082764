@@ -1,0 +1,101 @@
+INFO  15:27:48,844 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:27:48,893 - #2 program
+INFO  15:27:48,893 - #45 E1
+INFO  15:27:48,894 - #22 enum
+INFO  15:27:48,895 - #45 X
+INFO  15:27:48,895 - #3 {
+INFO  15:27:48,895 - #45 A
+INFO  15:27:48,895 - #8 ,
+INFO  15:27:48,896 - #45 B
+INFO  15:27:48,897 - #4 }
+INFO  15:27:48,897 - #3 {
+INFO  15:27:48,897 - #25 void
+INFO  15:27:48,897 - #45 main
+INFO  15:27:48,897 - #23 (
+INFO  15:27:48,897 - #24 )
+INFO  15:27:48,898 - #3 {
+INFO  15:27:48,898 - #32 print
+INFO  15:27:48,898 - #23 (
+INFO  15:27:48,898 - #45 X
+INFO  15:27:48,900 - #43 .
+INFO  15:27:48,901 - #44 length
+INFO  15:27:48,901 - #24 )
+INFO  15:27:48,903 - #6 ;
+INFO  15:27:48,904 - #4 }
+INFO  15:27:48,904 - #4 }
+INFO  15:27:48,909 - ProgramOk(
+  ProgramName(
+   E1
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         B
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementPrint(
+          ExprSimple(
+            SimpleExprTerm(
+              AddopTermListE(
+                Term(
+                  MulopFactorListE(
+                    Factor(
+                      UnaryEpsilon(
+                      ) [UnaryEpsilon]
+                      FactorOptionsDesignator(
+                        DesignatorChain(
+                          DesignatorEnumName(
+                           X
+                          ) [DesignatorEnumName]
+                          DesignatorMoreDotLength(
+                          ) [DesignatorMoreDotLength]
+                        ) [DesignatorChain]
+                      ) [FactorOptionsDesignator]
+                    ) [Factor]
+                  ) [MulopFactorListE]
+                ) [Term]
+              ) [AddopTermListE]
+            ) [SimpleExprTerm]
+          ) [ExprSimple]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  15:27:48,910 - ===================================
+ERROR 15:27:48,915 - length se moze koristiti samo nad nizom na linij 6
+INFO  15:27:48,915 - ===================================
+INFO  15:27:48,916 - Parsiranje NIJE uspesno zavrseno

@@ -1,0 +1,96 @@
+INFO  09:24:33,996 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:24:34,041 - #2 program
+INFO  09:24:34,041 - #45 Kaca
+INFO  09:24:34,041 - #5 const
+INFO  09:24:34,041 - #45 int
+INFO  09:24:34,041 - #45 pi
+INFO  09:24:34,042 - #7 =
+INFO  09:24:34,042 - #46 3
+INFO  09:24:34,042 - #6 ;
+INFO  09:24:34,044 - #5 const
+INFO  09:24:34,046 - #45 char
+INFO  09:24:34,047 - #45 c
+INFO  09:24:34,047 - #7 =
+INFO  09:24:34,047 - #48 c
+INFO  09:24:34,047 - #6 ;
+INFO  09:24:34,048 - #5 const
+INFO  09:24:34,048 - #45 bool
+INFO  09:24:34,048 - #45 b
+INFO  09:24:34,048 - #7 =
+INFO  09:24:34,048 - #47 1
+INFO  09:24:34,048 - #6 ;
+INFO  09:24:34,049 - #3 {
+INFO  09:24:34,049 - #25 void
+INFO  09:24:34,050 - #45 main
+INFO  09:24:34,050 - #23 (
+INFO  09:24:34,051 - #24 )
+INFO  09:24:34,051 - #3 {
+INFO  09:24:34,052 - #4 }
+INFO  09:24:34,053 - #4 }
+INFO  09:24:34,055 - Program(
+ Kaca
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListConst(
+        ConstVarEnumDeclListEpsilon(
+        ) [ConstVarEnumDeclListEpsilon]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            ConstTypeNum(
+             3
+            ) [ConstTypeNum]
+          ) [ConstDecl]
+          ConstDeclMoreEpsilon(
+          ) [ConstDeclMoreEpsilon]
+        ) [ConstDeclList]
+      ) [ConstVarEnumDeclListConst]
+      ConstDeclList(
+        Type(
+         char
+        ) [Type]
+        ConstDecl(
+         c
+          ConstTypeChar(
+           c
+          ) [ConstTypeChar]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    ConstDeclList(
+      Type(
+       bool
+      ) [Type]
+      ConstDecl(
+       b
+        ConstTypeBool(
+         1
+        ) [ConstTypeBool]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [Program]
+INFO  09:24:34,055 - ===================================
+INFO  09:24:34,055 - Parsiranje je uspesno zavrseno

@@ -1,0 +1,59 @@
+INFO  11:38:27,762 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:38:27,809 - #2 program
+INFO  11:38:27,809 - #45 test302
+INFO  11:38:27,810 - #3 {
+INFO  11:38:27,811 - #25 void
+INFO  11:38:27,812 - #45 main
+INFO  11:38:27,812 - #23 (
+INFO  11:38:27,812 - #24 )
+INFO  11:38:27,814 - #45 int
+INFO  11:38:27,814 - #45 k
+INFO  11:38:27,815 - #6 ;
+INFO  11:38:27,816 - #3 {
+INFO  11:38:27,816 - #30 return
+INFO  11:38:27,816 - #6 ;
+INFO  11:38:27,817 - #4 }
+INFO  11:38:27,818 - #4 }
+INFO  11:38:27,820 - ProgramOk(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           k
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceEpsilon(
+          ) [ExprOnceEpsilon]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  11:38:27,821 - ===================================
+INFO  11:38:27,829 - ===================================
+INFO  11:38:27,832 - Parsiranje je uspesno zavrseno

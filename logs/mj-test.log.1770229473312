@@ -1,0 +1,141 @@
+INFO  19:19:45,430 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:19:45,490 - #2 program
+INFO  19:19:45,490 - #45 Kaca
+INFO  19:19:45,490 - #5 const
+INFO  19:19:45,491 - #45 int
+INFO  19:19:45,491 - #45 pi
+INFO  19:19:45,492 - #7 =
+INFO  19:19:45,492 - #46 3
+INFO  19:19:45,492 - #6 ;
+INFO  19:19:45,494 - #45 int
+INFO  19:19:45,494 - #45 x
+INFO  19:19:45,495 - #8 ,
+INFO  19:19:45,495 - #45 y
+INFO  19:19:45,495 - #20 [
+INFO  19:19:45,495 - #21 ]
+INFO  19:19:45,495 - #6 ;
+INFO  19:19:45,495 - #45 char
+INFO  19:19:45,495 - #45 m
+INFO  19:19:45,495 - #6 ;
+INFO  19:19:45,496 - #3 {
+INFO  19:19:45,496 - #25 void
+INFO  19:19:45,496 - #45 main
+INFO  19:19:45,496 - #23 (
+INFO  19:19:45,496 - #24 )
+INFO  19:19:45,496 - #45 int
+INFO  19:19:45,497 - #45 k
+INFO  19:19:45,497 - #6 ;
+INFO  19:19:45,497 - #3 {
+INFO  19:19:45,497 - #32 print
+INFO  19:19:45,499 - #23 (
+INFO  19:19:45,499 - #46 1
+INFO  19:19:45,501 - #24 )
+INFO  19:19:45,503 - #6 ;
+INFO  19:19:45,503 - #4 }
+INFO  19:19:45,503 - #4 }
+INFO  19:19:45,508 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListVar(
+      ConstVarEnumDeclListConst(
+        ConstVarEnumDeclListEpsilon(
+        ) [ConstVarEnumDeclListEpsilon]
+        ConstDeclList(
+          Type(
+           int
+          ) [Type]
+          ConstDecl(
+           pi
+            ConstTypeNum(
+             3
+            ) [ConstTypeNum]
+          ) [ConstDecl]
+          ConstDeclMoreEpsilon(
+          ) [ConstDeclMoreEpsilon]
+        ) [ConstDeclList]
+      ) [ConstVarEnumDeclListConst]
+      VarDeclListYes(
+        Type(
+         int
+        ) [Type]
+        VarDeclIdentOnceVar(
+         x
+        ) [VarDeclIdentOnceVar]
+        VarDeclIdentMoreComma(
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+          VarDeclIdentOnceArray(
+           y
+          ) [VarDeclIdentOnceArray]
+        ) [VarDeclIdentMoreComma]
+      ) [VarDeclListYes]
+    ) [ConstVarEnumDeclListVar]
+    VarDeclListYes(
+      Type(
+       char
+      ) [Type]
+      VarDeclIdentOnceVar(
+       m
+      ) [VarDeclIdentOnceVar]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           k
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementPrint(
+          Expr(
+            ExprOptionsSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsNumber(
+                         1
+                        ) [FactorOptionsNumber]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprOptionsSimple]
+          ) [Expr]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  19:19:45,508 - ===================================
+INFO  19:19:45,514 - ===================================
+INFO  19:19:45,519 - Parsiranje je uspesno zavrseno

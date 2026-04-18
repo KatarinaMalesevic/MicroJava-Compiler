@@ -1,0 +1,92 @@
+INFO  17:45:40,682 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:45:40,725 - #2 program
+INFO  17:45:40,725 - #45 T5
+INFO  17:45:40,725 - #3 {
+INFO  17:45:40,726 - #45 int
+INFO  17:45:40,726 - #45 f
+INFO  17:45:40,727 - #23 (
+INFO  17:45:40,727 - #45 int
+INFO  17:45:40,727 - #45 a
+INFO  17:45:40,727 - #8 ,
+INFO  17:45:40,727 - #45 int
+INFO  17:45:40,727 - #45 a
+INFO  17:45:40,727 - #24 )
+INFO  17:45:40,730 - #3 {
+INFO  17:45:40,731 - #30 return
+INFO  17:45:40,731 - #45 a
+INFO  17:45:40,732 - #6 ;
+INFO  17:45:40,735 - #4 }
+INFO  17:45:40,735 - #4 }
+INFO  17:45:40,739 - ProgramOk(
+  ProgramName(
+   T5
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListYes(
+        FormParsYes(
+          Type(
+           int
+          ) [Type]
+          FormParsIdentOnceVar(
+           a
+          ) [FormParsIdentOnceVar]
+          FormParsIdentMoreComma(
+            Type(
+             int
+            ) [Type]
+           a
+            SquareOnceEpsilon(
+            ) [SquareOnceEpsilon]
+            FormParsIdentMoreEpsilon(
+            ) [FormParsIdentMoreEpsilon]
+          ) [FormParsIdentMoreComma]
+        ) [FormParsYes]
+      ) [FormParsListYes]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesignator(
+                          DesignatorVar(
+                           a
+                          ) [DesignatorVar]
+                        ) [FactorOptionsDesignator]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:45:40,740 - ===================================
+ERROR 17:45:40,749 - Parametar vec postoji: a na linij 4
+ERROR 17:45:40,750 - Nema main metode u programu! na linij 1
+INFO  17:45:40,750 - ===================================
+INFO  17:45:40,750 - Parsiranje NIJE uspesno zavrseno

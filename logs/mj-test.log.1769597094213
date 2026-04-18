@@ -1,0 +1,77 @@
+INFO  11:44:15,256 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:44:15,297 - #2 program
+INFO  11:44:15,298 - #45 test301
+INFO  11:44:15,298 - #3 {
+INFO  11:44:15,299 - #25 void
+INFO  11:44:15,300 - #45 main
+INFO  11:44:15,300 - #23 (
+INFO  11:44:15,300 - #24 )
+INFO  11:44:15,301 - #45 int
+INFO  11:44:15,302 - #45 bodovi
+INFO  11:44:15,303 - #6 ;
+INFO  11:44:15,304 - #45 int
+INFO  11:44:15,305 - #45 a
+INFO  11:44:15,305 - #8 ,
+INFO  11:44:15,305 - #6 ;
+ERROR 11:44:15,305 - 
+Sintaksna greska na liniji 10
+INFO  11:44:15,305 - #3 {
+INFO  11:44:15,305 - #4 }
+INFO  11:44:15,305 - #4 }
+ERROR 11:44:15,311 - Oporavak od greske deklaraciji globalne promenljive: 10
+INFO  11:44:15,316 - Program(
+  ProgramName(
+   test301
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodRec(
+          VarDeclListForMethodEpsilon(
+          ) [VarDeclListForMethodEpsilon]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceYes(
+             bodovi
+              SquareOnceEpsilon(
+              ) [SquareOnceEpsilon]
+            ) [VarDeclIdentOnceYes]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceYes(
+           a
+            SquareOnceEpsilon(
+            ) [SquareOnceEpsilon]
+          ) [VarDeclIdentOnceYes]
+          VarDeclIdentMoreComma(
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+            VarDeclIdentOnceError(
+            ) [VarDeclIdentOnceError]
+          ) [VarDeclIdentMoreComma]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [Program]
+INFO  11:44:15,316 - ===================================
+INFO  11:44:15,316 - Parsiranje NIJE uspesno zavrseno

@@ -1,0 +1,253 @@
+INFO  15:14:44,317 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:14:44,363 - #2 program
+INFO  15:14:44,363 - #45 test301
+INFO  15:14:44,363 - #22 enum
+INFO  15:14:44,364 - #45 Broj
+INFO  15:14:44,364 - #3 {
+INFO  15:14:44,364 - #45 NULA
+INFO  15:14:44,365 - #8 ,
+INFO  15:14:44,369 - #45 JEDAN
+INFO  15:14:44,369 - #8 ,
+INFO  15:14:44,369 - #45 PET
+INFO  15:14:44,370 - #7 =
+INFO  15:14:44,370 - #46 5
+INFO  15:14:44,370 - #8 ,
+INFO  15:14:44,370 - #45 DESET
+INFO  15:14:44,370 - #7 =
+INFO  15:14:44,370 - #46 10
+INFO  15:14:44,370 - #4 }
+INFO  15:14:44,370 - #5 const
+INFO  15:14:44,371 - #45 int
+INFO  15:14:44,371 - #45 nula
+INFO  15:14:44,371 - #7 =
+INFO  15:14:44,371 - #46 0
+INFO  15:14:44,372 - #6 ;
+INFO  15:14:44,372 - #5 const
+INFO  15:14:44,373 - #45 int
+INFO  15:14:44,373 - #45 jedan
+INFO  15:14:44,373 - #7 =
+INFO  15:14:44,373 - #46 1
+INFO  15:14:44,373 - #6 ;
+INFO  15:14:44,373 - #5 const
+INFO  15:14:44,373 - #45 int
+INFO  15:14:44,373 - #45 pet
+INFO  15:14:44,373 - #7 =
+INFO  15:14:44,373 - #46 5
+INFO  15:14:44,373 - #6 ;
+INFO  15:14:44,373 - #45 int
+INFO  15:14:44,373 - #45 niz
+INFO  15:14:44,373 - #20 [
+INFO  15:14:44,374 - #21 ]
+INFO  15:14:44,374 - #6 ;
+INFO  15:14:44,375 - #45 char
+INFO  15:14:44,375 - #45 nizch
+INFO  15:14:44,375 - #20 [
+INFO  15:14:44,375 - #21 ]
+INFO  15:14:44,375 - #6 ;
+INFO  15:14:44,375 - #45 int
+INFO  15:14:44,375 - #45 a
+INFO  15:14:44,375 - #8 ,
+INFO  15:14:44,375 - #8 ,
+ERROR 15:14:44,376 - 
+Sintaksna greska na liniji 12
+INFO  15:14:44,376 - #45 b
+INFO  15:14:44,376 - #6 ;
+INFO  15:14:44,376 - #3 {
+INFO  15:14:44,376 - #25 void
+INFO  15:14:44,376 - #45 main
+ERROR 15:14:44,376 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  15:14:44,377 - #23 (
+INFO  15:14:44,377 - #24 )
+INFO  15:14:44,378 - #3 {
+INFO  15:14:44,378 - #26 if
+INFO  15:14:44,378 - #23 (
+INFO  15:14:44,378 - #45 x
+INFO  15:14:44,379 - #8 ,
+ERROR 15:14:44,380 - 
+Sintaksna greska na liniji 17
+INFO  15:14:44,380 - #45 int
+INFO  15:14:44,380 - #45 y
+INFO  15:14:44,380 - #24 )
+INFO  15:14:44,380 - #3 {
+INFO  15:14:44,380 - #32 print
+INFO  15:14:44,381 - #23 (
+ERROR 15:14:44,381 - Oporavak: greska u uslovu, preskacem do ')'
+INFO  15:14:44,381 - #45 x
+INFO  15:14:44,381 - #24 )
+INFO  15:14:44,383 - #6 ;
+INFO  15:14:44,383 - #4 }
+INFO  15:14:44,384 - #4 }
+INFO  15:14:44,385 - #4 }
+INFO  15:14:44,390 - ProgramOk(
+  ProgramName(
+   test301
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListVar(
+      ConstVarEnumDeclListVar(
+        ConstVarEnumDeclListConst(
+          ConstVarEnumDeclListConst(
+            ConstVarEnumDeclListConst(
+              ConstVarEnumDeclListEnum(
+                ConstVarEnumDeclListEpsilon(
+                ) [ConstVarEnumDeclListEpsilon]
+                EnumDeclListDerived1(
+                 Broj
+                  EnumDeclIdentOnce(
+                   NULA
+                    EnumEqualNumEpsilon(
+                    ) [EnumEqualNumEpsilon]
+                  ) [EnumDeclIdentOnce]
+                  EnumDeclIdentMoreComma(
+                    EnumDeclIdentMoreComma(
+                      EnumDeclIdentMoreComma(
+                        EnumDeclIdentMoreEpsilon(
+                        ) [EnumDeclIdentMoreEpsilon]
+                        EnumDeclIdentOnce(
+                         JEDAN
+                          EnumEqualNumEpsilon(
+                          ) [EnumEqualNumEpsilon]
+                        ) [EnumDeclIdentOnce]
+                      ) [EnumDeclIdentMoreComma]
+                      EnumDeclIdentOnce(
+                       PET
+                        EnumEqualNumTrue(
+                         5
+                        ) [EnumEqualNumTrue]
+                      ) [EnumDeclIdentOnce]
+                    ) [EnumDeclIdentMoreComma]
+                    EnumDeclIdentOnce(
+                     DESET
+                      EnumEqualNumTrue(
+                       10
+                      ) [EnumEqualNumTrue]
+                    ) [EnumDeclIdentOnce]
+                  ) [EnumDeclIdentMoreComma]
+                ) [EnumDeclListDerived1]
+              ) [ConstVarEnumDeclListEnum]
+              ConstDeclList(
+                Type(
+                 int
+                ) [Type]
+                ConstDecl(
+                 nula
+                  ConstTypeNum(
+                   0
+                  ) [ConstTypeNum]
+                ) [ConstDecl]
+                ConstDeclMoreEpsilon(
+                ) [ConstDeclMoreEpsilon]
+              ) [ConstDeclList]
+            ) [ConstVarEnumDeclListConst]
+            ConstDeclList(
+              Type(
+               int
+              ) [Type]
+              ConstDecl(
+               jedan
+                ConstTypeNum(
+                 1
+                ) [ConstTypeNum]
+              ) [ConstDecl]
+              ConstDeclMoreEpsilon(
+              ) [ConstDeclMoreEpsilon]
+            ) [ConstDeclList]
+          ) [ConstVarEnumDeclListConst]
+          ConstDeclList(
+            Type(
+             int
+            ) [Type]
+            ConstDecl(
+             pet
+              ConstTypeNum(
+               5
+              ) [ConstTypeNum]
+            ) [ConstDecl]
+            ConstDeclMoreEpsilon(
+            ) [ConstDeclMoreEpsilon]
+          ) [ConstDeclList]
+        ) [ConstVarEnumDeclListConst]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceYes(
+           niz
+            SquareOnceTrue(
+            ) [SquareOnceTrue]
+          ) [VarDeclIdentOnceYes]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [ConstVarEnumDeclListVar]
+      VarDeclListYes(
+        Type(
+         char
+        ) [Type]
+        VarDeclIdentOnceYes(
+         nizch
+          SquareOnceTrue(
+          ) [SquareOnceTrue]
+        ) [VarDeclIdentOnceYes]
+        VarDeclIdentMoreEpsilon(
+        ) [VarDeclIdentMoreEpsilon]
+      ) [VarDeclListYes]
+    ) [ConstVarEnumDeclListVar]
+    VarDeclListError(
+    ) [VarDeclListError]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementIf(
+          ConditionError(
+          ) [ConditionError]
+          StatementS(
+            StatementListRec(
+              StatementListEpsilon(
+              ) [StatementListEpsilon]
+              StatementPrint(
+                ExprSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsDesignator(
+                              DesignatorVar(
+                               x
+                              ) [DesignatorVar]
+                            ) [FactorOptionsDesignator]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprSimple]
+                NumberOnceEpsilon(
+                ) [NumberOnceEpsilon]
+              ) [StatementPrint]
+            ) [StatementListRec]
+          ) [StatementS]
+          ElseOnceEpsilon(
+          ) [ElseOnceEpsilon]
+        ) [StatementIf]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  15:14:44,390 - ===================================
+INFO  15:14:44,390 - Parsiranje NIJE uspesno zavrseno

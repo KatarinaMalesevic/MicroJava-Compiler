@@ -1,0 +1,140 @@
+INFO  14:08:00,614 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:08:00,665 - #2 program
+INFO  14:08:00,666 - #45 T9
+INFO  14:08:00,666 - #5 const
+INFO  14:08:00,669 - #45 int
+INFO  14:08:00,669 - #45 pi
+INFO  14:08:00,670 - #7 =
+INFO  14:08:00,670 - #46 3
+INFO  14:08:00,671 - #6 ;
+INFO  14:08:00,672 - #22 enum
+INFO  14:08:00,673 - #45 X
+INFO  14:08:00,673 - #3 {
+INFO  14:08:00,673 - #45 A
+INFO  14:08:00,673 - #8 ,
+INFO  14:08:00,674 - #45 B
+INFO  14:08:00,674 - #4 }
+INFO  14:08:00,674 - #3 {
+INFO  14:08:00,675 - #25 void
+INFO  14:08:00,675 - #45 main
+INFO  14:08:00,675 - #23 (
+INFO  14:08:00,675 - #24 )
+INFO  14:08:00,676 - #45 int
+INFO  14:08:00,676 - #45 k
+INFO  14:08:00,678 - #6 ;
+INFO  14:08:00,678 - #3 {
+INFO  14:08:00,678 - #45 k
+INFO  14:08:00,679 - #7 =
+INFO  14:08:00,679 - #45 X
+INFO  14:08:00,679 - #43 .
+INFO  14:08:00,680 - #45 A
+INFO  14:08:00,680 - #6 ;
+INFO  14:08:00,683 - #4 }
+INFO  14:08:00,684 - #4 }
+INFO  14:08:00,691 - ProgramOk(
+  ProgramName(
+   T9
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          ConstTypeNum(
+           3
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         B
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           k
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             k
+            ) [DesignatorVar]
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesignator(
+                          DesignatorChain(
+                            DesignatorEnumName(
+                             X
+                            ) [DesignatorEnumName]
+                            DesignatorMoreDotIdent(
+                             A
+                            ) [DesignatorMoreDotIdent]
+                          ) [DesignatorChain]
+                        ) [FactorOptionsDesignator]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  14:08:00,691 - ===================================
+ERROR 14:08:00,697 - Nije enum: X na linij 12
+INFO  14:08:00,699 - ===================================
+INFO  14:08:00,700 - Parsiranje NIJE uspesno zavrseno

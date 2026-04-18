@@ -1,0 +1,203 @@
+INFO  14:53:16,589 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:53:16,667 - #2 program
+INFO  14:53:16,667 - #45 Kaca
+INFO  14:53:16,667 - #5 const
+INFO  14:53:16,668 - #45 int
+INFO  14:53:16,669 - #45 pi
+INFO  14:53:16,672 - #7 =
+INFO  14:53:16,673 - #46 5
+INFO  14:53:16,673 - #8 ,
+INFO  14:53:16,680 - #45 g
+INFO  14:53:16,680 - #7 =
+INFO  14:53:16,681 - #48 a
+INFO  14:53:16,681 - #6 ;
+INFO  14:53:16,682 - #45 int
+INFO  14:53:16,684 - #45 b
+INFO  14:53:16,684 - #8 ,
+INFO  14:53:16,685 - #45 m
+INFO  14:53:16,685 - #20 [
+INFO  14:53:16,686 - #21 ]
+INFO  14:53:16,686 - #6 ;
+INFO  14:53:16,687 - #3 {
+INFO  14:53:16,689 - #25 void
+INFO  14:53:16,690 - #45 mainn
+INFO  14:53:16,691 - #23 (
+INFO  14:53:16,691 - #24 )
+INFO  14:53:16,694 - #45 int
+INFO  14:53:16,694 - #45 a
+INFO  14:53:16,694 - #6 ;
+INFO  14:53:16,694 - #45 int
+INFO  14:53:16,694 - #45 b
+INFO  14:53:16,694 - #6 ;
+INFO  14:53:16,694 - #3 {
+INFO  14:53:16,694 - #45 a
+INFO  14:53:16,695 - #7 =
+INFO  14:53:16,696 - #45 b
+INFO  14:53:16,698 - #6 ;
+INFO  14:53:16,702 - #4 }
+INFO  14:53:16,703 - #45 int
+INFO  14:53:16,705 - #45 f
+INFO  14:53:16,706 - #23 (
+INFO  14:53:16,706 - #24 )
+INFO  14:53:16,706 - #3 {
+INFO  14:53:16,707 - #30 return
+INFO  14:53:16,707 - #47 1
+INFO  14:53:16,707 - #6 ;
+INFO  14:53:16,708 - #4 }
+INFO  14:53:16,709 - #4 }
+INFO  14:53:16,717 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          ConstTypeNum(
+           5
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreIdent(
+         g
+          ConstTypeChar(
+           a
+          ) [ConstTypeChar]
+          ConstDeclMoreEpsilon(
+          ) [ConstDeclMoreEpsilon]
+        ) [ConstDeclMoreIdent]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceVar(
+       b
+      ) [VarDeclIdentOnceVar]
+      VarDeclIdentMoreComma(
+        VarDeclIdentMoreEpsilon(
+        ) [VarDeclIdentMoreEpsilon]
+        VarDeclIdentOnceArray(
+         m
+        ) [VarDeclIdentOnceArray]
+      ) [VarDeclIdentMoreComma]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameVoid(
+         mainn
+        ) [MethodRetAndNameVoid]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodRec(
+          VarDeclListForMethodRec(
+            VarDeclListForMethodEpsilon(
+            ) [VarDeclListForMethodEpsilon]
+            VarDeclListYes(
+              Type(
+               int
+              ) [Type]
+              VarDeclIdentOnceVar(
+               a
+              ) [VarDeclIdentOnceVar]
+              VarDeclIdentMoreEpsilon(
+              ) [VarDeclIdentMoreEpsilon]
+            ) [VarDeclListYes]
+          ) [VarDeclListForMethodRec]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceVar(
+             b
+            ) [VarDeclIdentOnceVar]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             b
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsBool(
+                         1
+                        ) [FactorOptionsBool]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  14:53:16,718 - ===================================
+ERROR 14:53:16,731 - Tip promenljive g nije adekvatan. na linij 3
+ERROR 14:53:16,731 - Nema main metode u programu! na linij 1
+INFO  14:53:16,731 - ===================================
+INFO  14:53:16,732 - Parsiranje NIJE uspesno zavrseno

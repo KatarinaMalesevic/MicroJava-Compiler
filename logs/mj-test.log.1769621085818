@@ -1,0 +1,63 @@
+INFO  18:24:40,269 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:24:40,331 - #2 program
+INFO  18:24:40,331 - #45 Clean1
+INFO  18:24:40,332 - #3 {
+INFO  18:24:40,334 - #25 void
+INFO  18:24:40,334 - #45 main
+INFO  18:24:40,334 - #23 (
+INFO  18:24:40,334 - #24 )
+INFO  18:24:40,335 - #3 {
+INFO  18:24:40,336 - #32 print
+INFO  18:24:40,337 - #23 (
+INFO  18:24:40,337 - #46 1
+INFO  18:24:40,338 - #24 )
+INFO  18:24:40,339 - #6 ;
+INFO  18:24:40,339 - #4 }
+INFO  18:24:40,340 - #4 }
+INFO  18:24:40,342 - ProgramOk(
+  ProgramName(
+   Clean1
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementPrint(
+          ExprSimple(
+            SimpleExprTerm(
+              AddopTermListE(
+                Term(
+                  MulopFactorListE(
+                    Factor(
+                      UnaryEpsilon(
+                      ) [UnaryEpsilon]
+                      FactorOptionsNumber(
+                       1
+                      ) [FactorOptionsNumber]
+                    ) [Factor]
+                  ) [MulopFactorListE]
+                ) [Term]
+              ) [AddopTermListE]
+            ) [SimpleExprTerm]
+          ) [ExprSimple]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  18:24:40,343 - ===================================
+INFO  18:24:40,343 - Parsiranje je uspesno zavrseno

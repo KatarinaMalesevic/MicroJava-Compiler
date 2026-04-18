@@ -1,0 +1,50 @@
+INFO  13:14:59,474 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:14:59,513 - #2 program
+INFO  13:14:59,513 - #45 testRecover
+INFO  13:14:59,513 - #45 int
+INFO  13:14:59,514 - #45 a
+INFO  13:14:59,515 - #8 ,
+INFO  13:14:59,517 - #8 ,
+ERROR 13:14:59,517 - 
+Sintaksna greska na liniji 3
+INFO  13:14:59,517 - #45 b
+INFO  13:14:59,517 - #6 ;
+INFO  13:14:59,517 - #3 {
+INFO  13:14:59,518 - #25 void
+INFO  13:14:59,518 - #45 f
+ERROR 13:14:59,518 - Oporavak od greske u deklaraciji globalne promenljive  preskacem do ';'
+INFO  13:14:59,519 - #23 (
+INFO  13:14:59,519 - #45 int
+INFO  13:14:59,520 - #45 x
+INFO  13:14:59,520 - #8 ,
+INFO  13:14:59,520 - #8 ,
+ERROR 13:14:59,520 - 
+Sintaksna greska na liniji 5
+INFO  13:14:59,520 - #45 int
+INFO  13:14:59,520 - #45 y
+INFO  13:14:59,520 - #24 )
+ERROR 13:14:59,520 - Oporavak od greske u formalnim parametrima  preskacem do ',' ili ')'
+INFO  13:14:59,522 - #3 {
+INFO  13:14:59,522 - #45 a
+INFO  13:14:59,523 - #7 =
+INFO  13:14:59,523 - #6 ;
+ERROR 13:14:59,523 - 
+Sintaksna greska na liniji 6
+INFO  13:14:59,523 - #26 if
+INFO  13:14:59,523 - #23 (
+INFO  13:14:59,523 - #46 1
+INFO  13:14:59,523 - #16 <
+INFO  13:14:59,523 - #24 )
+INFO  13:14:59,524 - #32 print
+INFO  13:14:59,524 - #23 (
+INFO  13:14:59,524 - #46 1
+INFO  13:14:59,524 - #24 )
+INFO  13:14:59,524 - #6 ;
+INFO  13:14:59,524 - #32 print
+INFO  13:14:59,524 - #23 (
+INFO  13:14:59,524 - #46 2
+INFO  13:14:59,524 - #24 )
+INFO  13:14:59,524 - #6 ;
+INFO  13:14:59,525 - #4 }
+INFO  13:14:59,525 - #4 }
+ERROR 13:14:59,525 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 11

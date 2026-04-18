@@ -1,0 +1,73 @@
+INFO  18:00:49,582 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:00:49,624 - #2 program
+INFO  18:00:49,624 - #45 Test
+INFO  18:00:49,624 - #3 {
+INFO  18:00:49,625 - #45 int
+INFO  18:00:49,626 - #45 f
+INFO  18:00:49,627 - #23 (
+INFO  18:00:49,628 - #24 )
+INFO  18:00:49,629 - #3 {
+INFO  18:00:49,630 - #4 }
+INFO  18:00:49,630 - #25 void
+INFO  18:00:49,632 - #45 main
+INFO  18:00:49,632 - #23 (
+INFO  18:00:49,632 - #24 )
+INFO  18:00:49,632 - #3 {
+INFO  18:00:49,632 - #45 f
+INFO  18:00:49,632 - #23 (
+INFO  18:00:49,632 - #24 )
+INFO  18:00:49,633 - #6 ;
+INFO  18:00:49,633 - #4 }
+INFO  18:00:49,634 - #4 }
+INFO  18:00:49,637 - ProgramOk(
+  ProgramName(
+   Test
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameType(
+          Type(
+           int
+          ) [Type]
+         f
+        ) [MethodRetAndNameType]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementActPar(
+            DesignatorVar(
+             f
+            ) [DesignatorVar]
+            ActParsOnceEpsilon(
+            ) [ActParsOnceEpsilon]
+          ) [DesignatorStatementActPar]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  18:00:49,639 - ===================================
+INFO  18:00:49,650 - ===================================
+INFO  18:00:49,654 - Parsiranje je uspesno zavrseno

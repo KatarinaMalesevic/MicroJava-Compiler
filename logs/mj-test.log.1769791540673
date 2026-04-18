@@ -1,0 +1,67 @@
+INFO  17:45:33,331 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:45:33,368 - #2 program
+INFO  17:45:33,368 - #45 T4
+INFO  17:45:33,368 - #3 {
+INFO  17:45:33,369 - #25 void
+INFO  17:45:33,369 - #45 main
+INFO  17:45:33,369 - #23 (
+INFO  17:45:33,369 - #24 )
+INFO  17:45:33,369 - #45 int
+INFO  17:45:33,370 - #45 x
+INFO  17:45:33,371 - #6 ;
+INFO  17:45:33,372 - #45 int
+INFO  17:45:33,372 - #45 x
+INFO  17:45:33,372 - #6 ;
+INFO  17:45:33,372 - #3 {
+INFO  17:45:33,372 - #4 }
+INFO  17:45:33,373 - #4 }
+INFO  17:45:33,376 - ProgramOk(
+  ProgramName(
+   T4
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodRec(
+          VarDeclListForMethodEpsilon(
+          ) [VarDeclListForMethodEpsilon]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceVar(
+             x
+            ) [VarDeclIdentOnceVar]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           x
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:45:33,376 - ===================================
+ERROR 17:45:33,384 - Promenljiva sa imenom x vec postoji! na linij 4
+INFO  17:45:33,384 - ===================================
+INFO  17:45:33,384 - Parsiranje NIJE uspesno zavrseno

@@ -1,0 +1,123 @@
+program Test1 {
+    void main() int x; {
+        x = 3;
+        switch(x) {
+            case 1: print(1);
+            case 2: print(2);
+            case 3: print(3);
+        }
+    }
+}
+program Test3 {
+    void main() int x; {
+        x = 2;
+        switch(x) {
+            case 1: print(1); break;
+            case 2: print(2); break;
+            case 3: print(3);
+        }
+    }
+}
+program T1 {
+    void main() int x; {
+        x = 2;
+        switch(x) {
+            case 1: print(1);
+            case 2: print(2);
+            case 3: print(3);
+        }
+    }
+}
+program T5 {
+    void main() int x; {
+        x = 10;
+        switch(x) {
+            case 1: print(1);
+            case 2: print(2);
+            case 3: print(3);
+        }
+        print(x + 5);
+    }
+}
+program T9 {
+    void main() int i; {
+        for(i = 1; i <= 3; i++)
+            switch(i) {
+                case 1: print(1);
+                case 2: print(2);
+                case 3: print(3);
+            }
+    }
+}
+program T10 {
+    void main() int i; {
+        for(i = 1; i <= 3; i++)
+            switch(i) {
+                case 1: print(1); break;
+                case 2: print(2); break;
+                case 3: print(3); break;
+            }
+    }
+}
+program T11 {
+    void main() int i; {
+        for(i = 1; i <= 3; i++)
+            switch(i) {
+                case 1: print(1); continue;
+                case 2: print(2);
+                case 3: print(3);
+            }
+    }
+}
+program T12 {
+    void main() int x; {
+        x = 2;
+
+        switch(x) {
+            case 1: print(1);
+            case 2: print(2);
+        }
+
+        switch(x) {
+            case 1: print(10);
+            case 2: print(20);
+        }
+    }
+}
+program T13 {
+    void main() int x; {
+        x = 2;
+
+        switch(x) {
+            case 1: print(1);
+            case 2:
+                switch(3) {
+                    case 2: print(20);
+                    case 3: print(30);
+                }
+            case 3: print(3);
+        }
+    }
+}
+program T14 {
+    void main() int x; {
+        x = 2;
+        switch(x) {
+            case 1: print(1); break;
+            case 2: print(2);
+            case 3: print(3); break;
+            case 4: print(4);
+        }
+    }
+}
+program T18 {
+    void main() int i; {
+        for(i = 1; i <= 3; i++)
+            switch(i) {
+                case 1: print(1); break;
+                case 2: print(2);
+                case 3: print(3);
+            }
+            print(i);
+    }
+}

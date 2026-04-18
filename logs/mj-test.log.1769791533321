@@ -1,0 +1,79 @@
+INFO  17:45:26,854 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:45:26,917 - #2 program
+INFO  17:45:26,917 - #45 T3
+INFO  17:45:26,918 - #5 const
+INFO  17:45:26,918 - #45 int
+INFO  17:45:26,918 - #45 a
+INFO  17:45:26,919 - #7 =
+INFO  17:45:26,919 - #46 5
+INFO  17:45:26,919 - #6 ;
+INFO  17:45:26,921 - #5 const
+INFO  17:45:26,923 - #45 int
+INFO  17:45:26,924 - #45 a
+INFO  17:45:26,924 - #7 =
+INFO  17:45:26,924 - #46 7
+INFO  17:45:26,924 - #6 ;
+INFO  17:45:26,924 - #3 {
+INFO  17:45:26,924 - #25 void
+INFO  17:45:26,924 - #45 main
+INFO  17:45:26,924 - #23 (
+INFO  17:45:26,924 - #24 )
+INFO  17:45:26,925 - #3 {
+INFO  17:45:26,925 - #4 }
+INFO  17:45:26,926 - #4 }
+INFO  17:45:26,928 - ProgramOk(
+  ProgramName(
+   T3
+  ) [ProgramName]
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         a
+          ConstTypeNum(
+           5
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       a
+        ConstTypeNum(
+         7
+        ) [ConstTypeNum]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:45:26,929 - ===================================
+ERROR 17:45:26,938 - Konstanta sa imenom a vec postoji! na linij 4
+INFO  17:45:26,939 - ===================================
+INFO  17:45:26,939 - Parsiranje NIJE uspesno zavrseno

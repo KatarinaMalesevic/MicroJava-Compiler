@@ -1,0 +1,106 @@
+INFO  21:26:23,230 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:26:23,274 - #2 program
+INFO  21:26:23,274 - #45 test302
+INFO  21:26:23,274 - #45 int
+INFO  21:26:23,275 - #45 a
+INFO  21:26:23,276 - #7 =
+ERROR 21:26:23,277 - 
+Sintaksna greska na liniji 4
+INFO  21:26:23,277 - #46 5
+INFO  21:26:23,277 - #6 ;
+INFO  21:26:23,277 - #3 {
+INFO  21:26:23,278 - #25 void
+INFO  21:26:23,278 - #45 main
+ERROR 21:26:23,278 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  21:26:23,279 - #23 (
+INFO  21:26:23,280 - #24 )
+INFO  21:26:23,280 - #45 int
+INFO  21:26:23,281 - #45 m
+INFO  21:26:23,282 - #6 ;
+INFO  21:26:23,282 - #3 {
+INFO  21:26:23,282 - #45 m
+INFO  21:26:23,283 - #7 =
+INFO  21:26:23,284 - #45 a
+INFO  21:26:23,284 - #6 ;
+INFO  21:26:23,287 - #4 }
+INFO  21:26:23,287 - #4 }
+INFO  21:26:23,290 - ProgramOk(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceError(
+      ) [VarDeclIdentOnceError]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           m
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             m
+            ) [DesignatorVar]
+            Expr(
+              ExprOptionsSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             a
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprOptionsSimple]
+            ) [Expr]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  21:26:23,291 - ===================================
+ERROR 21:26:23,296 - Promenljiva kojoj se pristupa nije definisana: a na linij 7
+ERROR 21:26:23,297 - Neadekvatna dodela vrednosti u promenljivu m na linij 7
+INFO  21:26:23,297 - ===================================
+INFO  21:26:23,298 - Parsiranje NIJE uspesno zavrseno

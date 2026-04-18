@@ -1,0 +1,244 @@
+INFO  17:32:02,047 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:32:02,093 - #2 program
+INFO  17:32:02,093 - #45 P1
+INFO  17:32:02,093 - #22 enum
+INFO  17:32:02,094 - #45 X
+INFO  17:32:02,094 - #3 {
+INFO  17:32:02,094 - #45 A
+INFO  17:32:02,096 - #8 ,
+INFO  17:32:02,098 - #45 B
+INFO  17:32:02,098 - #4 }
+INFO  17:32:02,098 - #5 const
+INFO  17:32:02,098 - #45 int
+INFO  17:32:02,099 - #45 o
+INFO  17:32:02,099 - #7 =
+INFO  17:32:02,099 - #46 5
+INFO  17:32:02,099 - #6 ;
+INFO  17:32:02,100 - #5 const
+INFO  17:32:02,102 - #45 int
+INFO  17:32:02,102 - #45 d
+INFO  17:32:02,102 - #7 =
+INFO  17:32:02,102 - #46 5
+INFO  17:32:02,102 - #6 ;
+INFO  17:32:02,102 - #3 {
+INFO  17:32:02,102 - #25 void
+INFO  17:32:02,103 - #45 main
+INFO  17:32:02,103 - #23 (
+INFO  17:32:02,103 - #24 )
+INFO  17:32:02,103 - #45 int
+INFO  17:32:02,104 - #45 a
+INFO  17:32:02,104 - #20 [
+INFO  17:32:02,104 - #21 ]
+INFO  17:32:02,104 - #6 ;
+INFO  17:32:02,104 - #45 int
+INFO  17:32:02,105 - #45 x
+INFO  17:32:02,105 - #6 ;
+INFO  17:32:02,105 - #45 char
+INFO  17:32:02,105 - #45 m
+INFO  17:32:02,105 - #6 ;
+INFO  17:32:02,105 - #3 {
+INFO  17:32:02,105 - #45 a
+INFO  17:32:02,105 - #7 =
+INFO  17:32:02,105 - #42 new
+INFO  17:32:02,106 - #45 int
+INFO  17:32:02,106 - #20 [
+INFO  17:32:02,106 - #45 o
+INFO  17:32:02,106 - #18 +
+INFO  17:32:02,108 - #45 d
+INFO  17:32:02,110 - #21 ]
+INFO  17:32:02,110 - #6 ;
+INFO  17:32:02,110 - #45 o
+INFO  17:32:02,110 - #37 ++
+INFO  17:32:02,111 - #6 ;
+INFO  17:32:02,111 - #4 }
+INFO  17:32:02,111 - #4 }
+INFO  17:32:02,115 - ProgramOk(
+  ProgramName(
+   P1
+  ) [ProgramName]
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEnum(
+        ConstVarEnumDeclListEpsilon(
+        ) [ConstVarEnumDeclListEpsilon]
+        EnumDeclList(
+          EnumStart(
+           X
+          ) [EnumStart]
+          EnumDeclIdentOnce(
+           A
+            EnumEqualNumEpsilon(
+            ) [EnumEqualNumEpsilon]
+          ) [EnumDeclIdentOnce]
+          EnumDeclIdentMoreComma(
+            EnumDeclIdentMoreEpsilon(
+            ) [EnumDeclIdentMoreEpsilon]
+            EnumDeclIdentOnce(
+             B
+              EnumEqualNumEpsilon(
+              ) [EnumEqualNumEpsilon]
+            ) [EnumDeclIdentOnce]
+          ) [EnumDeclIdentMoreComma]
+        ) [EnumDeclList]
+      ) [ConstVarEnumDeclListEnum]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         o
+          ConstTypeNum(
+           5
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       d
+        ConstTypeNum(
+         5
+        ) [ConstTypeNum]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodRec(
+          VarDeclListForMethodRec(
+            VarDeclListForMethodEpsilon(
+            ) [VarDeclListForMethodEpsilon]
+            VarDeclListYes(
+              Type(
+               int
+              ) [Type]
+              VarDeclIdentOnceArray(
+               a
+              ) [VarDeclIdentOnceArray]
+              VarDeclIdentMoreEpsilon(
+              ) [VarDeclIdentMoreEpsilon]
+            ) [VarDeclListYes]
+          ) [VarDeclListForMethodRec]
+          VarDeclListYes(
+            Type(
+             int
+            ) [Type]
+            VarDeclIdentOnceVar(
+             x
+            ) [VarDeclIdentOnceVar]
+            VarDeclIdentMoreEpsilon(
+            ) [VarDeclIdentMoreEpsilon]
+          ) [VarDeclListYes]
+        ) [VarDeclListForMethodRec]
+        VarDeclListYes(
+          Type(
+           char
+          ) [Type]
+          VarDeclIdentOnceVar(
+           m
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              Expr(
+                ExprOptionsSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNew(
+                              Type(
+                               int
+                              ) [Type]
+                              Expr(
+                                ExprOptionsSimple(
+                                  SimpleExprTerm(
+                                    AddopTermListYes(
+                                      AddopTermListE(
+                                        Term(
+                                          MulopFactorListE(
+                                            Factor(
+                                              UnaryEpsilon(
+                                              ) [UnaryEpsilon]
+                                              FactorOptionsDesignator(
+                                                DesignatorVar(
+                                                 o
+                                                ) [DesignatorVar]
+                                              ) [FactorOptionsDesignator]
+                                            ) [Factor]
+                                          ) [MulopFactorListE]
+                                        ) [Term]
+                                      ) [AddopTermListE]
+                                      AddopPlus(
+                                      ) [AddopPlus]
+                                      Term(
+                                        MulopFactorListE(
+                                          Factor(
+                                            UnaryEpsilon(
+                                            ) [UnaryEpsilon]
+                                            FactorOptionsDesignator(
+                                              DesignatorVar(
+                                               d
+                                              ) [DesignatorVar]
+                                            ) [FactorOptionsDesignator]
+                                          ) [Factor]
+                                        ) [MulopFactorListE]
+                                      ) [Term]
+                                    ) [AddopTermListYes]
+                                  ) [SimpleExprTerm]
+                                ) [ExprOptionsSimple]
+                              ) [Expr]
+                            ) [FactorOptionsNew]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprOptionsSimple]
+              ) [Expr]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementDes(
+          DesignatorStatementInc(
+            DesignatorVar(
+             o
+            ) [DesignatorVar]
+          ) [DesignatorStatementInc]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:32:02,116 - ===================================
+ERROR 17:32:02,123 - Inkrement neadekvatne promenljive o na linij 9
+INFO  17:32:02,123 - ===================================
+INFO  17:32:02,123 - Parsiranje NIJE uspesno zavrseno

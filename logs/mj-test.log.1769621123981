@@ -1,0 +1,221 @@
+INFO  18:25:17,679 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:25:17,726 - #2 program
+INFO  18:25:17,726 - #45 Clean6
+INFO  18:25:17,726 - #45 int
+INFO  18:25:17,728 - #45 x
+INFO  18:25:17,729 - #6 ;
+INFO  18:25:17,730 - #3 {
+INFO  18:25:17,731 - #25 void
+INFO  18:25:17,731 - #45 main
+INFO  18:25:17,731 - #23 (
+INFO  18:25:17,731 - #24 )
+INFO  18:25:17,731 - #3 {
+INFO  18:25:17,732 - #45 x
+INFO  18:25:17,732 - #7 =
+INFO  18:25:17,733 - #46 2
+INFO  18:25:17,734 - #6 ;
+INFO  18:25:17,736 - #33 switch
+INFO  18:25:17,736 - #23 (
+INFO  18:25:17,736 - #45 x
+INFO  18:25:17,736 - #24 )
+INFO  18:25:17,736 - #3 {
+INFO  18:25:17,737 - #35 case
+INFO  18:25:17,737 - #46 1
+INFO  18:25:17,738 - #36 :
+INFO  18:25:17,738 - #32 print
+INFO  18:25:17,738 - #23 (
+INFO  18:25:17,738 - #46 1
+INFO  18:25:17,738 - #24 )
+INFO  18:25:17,738 - #6 ;
+INFO  18:25:17,738 - #35 case
+INFO  18:25:17,739 - #46 2
+INFO  18:25:17,739 - #36 :
+INFO  18:25:17,739 - #32 print
+INFO  18:25:17,739 - #23 (
+INFO  18:25:17,739 - #46 2
+INFO  18:25:17,739 - #24 )
+INFO  18:25:17,739 - #6 ;
+INFO  18:25:17,739 - #35 case
+INFO  18:25:17,739 - #46 3
+INFO  18:25:17,739 - #36 :
+INFO  18:25:17,739 - #32 print
+INFO  18:25:17,739 - #23 (
+INFO  18:25:17,739 - #46 3
+INFO  18:25:17,739 - #24 )
+INFO  18:25:17,740 - #6 ;
+INFO  18:25:17,740 - #4 }
+INFO  18:25:17,740 - #4 }
+INFO  18:25:17,740 - #4 }
+INFO  18:25:17,744 - ProgramOk(
+  ProgramName(
+   Clean6
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceYes(
+       x
+        SquareOnceEpsilon(
+        ) [SquareOnceEpsilon]
+      ) [VarDeclIdentOnceYes]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               x
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsNumber(
+                           2
+                          ) [FactorOptionsNumber]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementSwitch(
+          ExprSimple(
+            SimpleExprTerm(
+              AddopTermListE(
+                Term(
+                  MulopFactorListE(
+                    Factor(
+                      UnaryEpsilon(
+                      ) [UnaryEpsilon]
+                      FactorOptionsDesignator(
+                        DesignatorVar(
+                         x
+                        ) [DesignatorVar]
+                      ) [FactorOptionsDesignator]
+                    ) [Factor]
+                  ) [MulopFactorListE]
+                ) [Term]
+              ) [AddopTermListE]
+            ) [SimpleExprTerm]
+          ) [ExprSimple]
+          SwitchCaseYes(
+            SwitchCaseYes(
+              SwitchCaseYes(
+                SwitchCaseEpsilon(
+                ) [SwitchCaseEpsilon]
+               1
+                StatementListRec(
+                  StatementListEpsilon(
+                  ) [StatementListEpsilon]
+                  StatementPrint(
+                    ExprSimple(
+                      SimpleExprTerm(
+                        AddopTermListE(
+                          Term(
+                            MulopFactorListE(
+                              Factor(
+                                UnaryEpsilon(
+                                ) [UnaryEpsilon]
+                                FactorOptionsNumber(
+                                 1
+                                ) [FactorOptionsNumber]
+                              ) [Factor]
+                            ) [MulopFactorListE]
+                          ) [Term]
+                        ) [AddopTermListE]
+                      ) [SimpleExprTerm]
+                    ) [ExprSimple]
+                    NumberOnceEpsilon(
+                    ) [NumberOnceEpsilon]
+                  ) [StatementPrint]
+                ) [StatementListRec]
+              ) [SwitchCaseYes]
+             2
+              StatementListRec(
+                StatementListEpsilon(
+                ) [StatementListEpsilon]
+                StatementPrint(
+                  ExprSimple(
+                    SimpleExprTerm(
+                      AddopTermListE(
+                        Term(
+                          MulopFactorListE(
+                            Factor(
+                              UnaryEpsilon(
+                              ) [UnaryEpsilon]
+                              FactorOptionsNumber(
+                               2
+                              ) [FactorOptionsNumber]
+                            ) [Factor]
+                          ) [MulopFactorListE]
+                        ) [Term]
+                      ) [AddopTermListE]
+                    ) [SimpleExprTerm]
+                  ) [ExprSimple]
+                  NumberOnceEpsilon(
+                  ) [NumberOnceEpsilon]
+                ) [StatementPrint]
+              ) [StatementListRec]
+            ) [SwitchCaseYes]
+           3
+            StatementListRec(
+              StatementListEpsilon(
+              ) [StatementListEpsilon]
+              StatementPrint(
+                ExprSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNumber(
+                             3
+                            ) [FactorOptionsNumber]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprSimple]
+                NumberOnceEpsilon(
+                ) [NumberOnceEpsilon]
+              ) [StatementPrint]
+            ) [StatementListRec]
+          ) [SwitchCaseYes]
+        ) [StatementSwitch]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  18:25:17,745 - ===================================
+INFO  18:25:17,745 - Parsiranje je uspesno zavrseno

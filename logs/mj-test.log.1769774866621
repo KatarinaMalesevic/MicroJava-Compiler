@@ -1,0 +1,137 @@
+INFO  13:04:15,473 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:04:15,517 - #2 program
+INFO  13:04:15,517 - #45 Kaca
+INFO  13:04:15,519 - #5 const
+INFO  13:04:15,519 - #45 int
+INFO  13:04:15,519 - #45 pi
+INFO  13:04:15,520 - #7 =
+INFO  13:04:15,520 - #46 3
+INFO  13:04:15,521 - #6 ;
+INFO  13:04:15,523 - #3 {
+INFO  13:04:15,524 - #25 void
+INFO  13:04:15,524 - #45 main
+INFO  13:04:15,524 - #23 (
+INFO  13:04:15,524 - #24 )
+INFO  13:04:15,525 - #3 {
+INFO  13:04:15,525 - #45 a
+INFO  13:04:15,526 - #7 =
+INFO  13:04:15,526 - #45 b
+INFO  13:04:15,526 - #6 ;
+INFO  13:04:15,528 - #4 }
+INFO  13:04:15,529 - #45 int
+INFO  13:04:15,529 - #45 f
+INFO  13:04:15,529 - #23 (
+INFO  13:04:15,529 - #24 )
+INFO  13:04:15,529 - #3 {
+INFO  13:04:15,530 - #30 return
+INFO  13:04:15,530 - #47 1
+INFO  13:04:15,530 - #6 ;
+INFO  13:04:15,530 - #4 }
+INFO  13:04:15,530 - #4 }
+INFO  13:04:15,534 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        ConstTypeNum(
+         3
+        ) [ConstTypeNum]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameVoid(
+         main
+        ) [MethodRetAndNameVoid]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             b
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsBool(
+                         1
+                        ) [FactorOptionsBool]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  13:04:15,534 - ===================================
+INFO  13:04:15,545 - ===================================
+INFO  13:04:15,545 - Parsiranje je uspesno zavrseno

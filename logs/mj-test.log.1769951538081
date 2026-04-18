@@ -1,0 +1,141 @@
+INFO  14:11:49,088 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:11:49,140 - #2 program
+INFO  14:11:49,140 - #45 T9
+INFO  14:11:49,140 - #5 const
+INFO  14:11:49,141 - #45 int
+INFO  14:11:49,141 - #45 pi
+INFO  14:11:49,141 - #7 =
+INFO  14:11:49,141 - #46 3
+INFO  14:11:49,141 - #6 ;
+INFO  14:11:49,142 - #22 enum
+INFO  14:11:49,142 - #45 X
+INFO  14:11:49,142 - #3 {
+INFO  14:11:49,142 - #45 A
+INFO  14:11:49,142 - #8 ,
+INFO  14:11:49,144 - #45 B
+INFO  14:11:49,144 - #4 }
+INFO  14:11:49,144 - #3 {
+INFO  14:11:49,146 - #25 void
+INFO  14:11:49,146 - #45 main
+INFO  14:11:49,146 - #23 (
+INFO  14:11:49,147 - #24 )
+INFO  14:11:49,148 - #45 int
+INFO  14:11:49,149 - #45 k
+INFO  14:11:49,150 - #20 [
+INFO  14:11:49,150 - #21 ]
+INFO  14:11:49,150 - #6 ;
+INFO  14:11:49,151 - #3 {
+INFO  14:11:49,151 - #45 k
+INFO  14:11:49,152 - #7 =
+INFO  14:11:49,152 - #45 X
+INFO  14:11:49,153 - #43 .
+INFO  14:11:49,154 - #45 A
+INFO  14:11:49,154 - #6 ;
+INFO  14:11:49,156 - #4 }
+INFO  14:11:49,156 - #4 }
+INFO  14:11:49,163 - ProgramOk(
+  ProgramName(
+   T9
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListConst(
+      ConstVarEnumDeclListEpsilon(
+      ) [ConstVarEnumDeclListEpsilon]
+      ConstDeclList(
+        Type(
+         int
+        ) [Type]
+        ConstDecl(
+         pi
+          ConstTypeNum(
+           3
+          ) [ConstTypeNum]
+        ) [ConstDecl]
+        ConstDeclMoreEpsilon(
+        ) [ConstDeclMoreEpsilon]
+      ) [ConstDeclList]
+    ) [ConstVarEnumDeclListConst]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         B
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceArray(
+           k
+          ) [VarDeclIdentOnceArray]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             k
+            ) [DesignatorVar]
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsDesignator(
+                          DesignatorChain(
+                            DesignatorEnumName(
+                             X
+                            ) [DesignatorEnumName]
+                            DesignatorMoreDotIdent(
+                             A
+                            ) [DesignatorMoreDotIdent]
+                          ) [DesignatorChain]
+                        ) [FactorOptionsDesignator]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  14:11:49,164 - ===================================
+INFO  14:11:49,170 - ===================================
+INFO  14:11:49,171 - Parsiranje je uspesno zavrseno

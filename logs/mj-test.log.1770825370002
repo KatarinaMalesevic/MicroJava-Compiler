@@ -1,0 +1,110 @@
+INFO  16:55:30,378 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:55:30,421 - #2 program
+INFO  16:55:30,421 - #45 Test5
+INFO  16:55:30,422 - #3 {
+INFO  16:55:30,423 - #45 int
+INFO  16:55:30,423 - #45 f
+INFO  16:55:30,424 - #23 (
+INFO  16:55:30,424 - #45 int
+INFO  16:55:30,424 - #45 a
+INFO  16:55:30,424 - #24 )
+INFO  16:55:30,425 - #3 {
+INFO  16:55:30,426 - #4 }
+INFO  16:55:30,426 - #25 void
+INFO  16:55:30,427 - #45 main
+INFO  16:55:30,427 - #23 (
+INFO  16:55:30,427 - #24 )
+INFO  16:55:30,428 - #3 {
+INFO  16:55:30,428 - #45 f
+INFO  16:55:30,428 - #23 (
+INFO  16:55:30,428 - #46 3
+INFO  16:55:30,429 - #24 )
+INFO  16:55:30,432 - #6 ;
+INFO  16:55:30,432 - #4 }
+INFO  16:55:30,432 - #4 }
+INFO  16:55:30,438 - ProgramOk(
+  ProgramName(
+   Test5
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameType(
+          Type(
+           int
+          ) [Type]
+         f
+        ) [MethodRetAndNameType]
+        FormParsListYes(
+          FormParsYes(
+            Type(
+             int
+            ) [Type]
+            FormParsIdentOnceVar(
+             a
+            ) [FormParsIdentOnceVar]
+            FormParsIdentMoreEpsilon(
+            ) [FormParsIdentMoreEpsilon]
+          ) [FormParsYes]
+        ) [FormParsListYes]
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementActPar(
+            DesignatorVar(
+             f
+            ) [DesignatorVar]
+            ActParsOnceYes(
+              ActPars(
+                ExprListE(
+                  Expr(
+                    ExprOptionsSimple(
+                      SimpleExprTerm(
+                        AddopTermListE(
+                          Term(
+                            MulopFactorListE(
+                              Factor(
+                                UnaryEpsilon(
+                                ) [UnaryEpsilon]
+                                FactorOptionsNumber(
+                                 3
+                                ) [FactorOptionsNumber]
+                              ) [Factor]
+                            ) [MulopFactorListE]
+                          ) [Term]
+                        ) [AddopTermListE]
+                      ) [SimpleExprTerm]
+                    ) [ExprOptionsSimple]
+                  ) [Expr]
+                ) [ExprListE]
+              ) [ActPars]
+            ) [ActParsOnceYes]
+          ) [DesignatorStatementActPar]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  16:55:30,438 - ===================================
+ERROR 16:55:30,448 - Potrebno je da postoji return na linij 2
+INFO  16:55:30,449 - ===================================
+INFO  16:55:30,449 - Parsiranje NIJE uspesno zavrseno

@@ -1,0 +1,92 @@
+INFO  09:35:27,977 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:35:28,051 - #2 program
+INFO  09:35:28,051 - #45 Kaca
+INFO  09:35:28,051 - #45 int
+INFO  09:35:28,053 - #45 pi
+INFO  09:35:28,054 - #6 ;
+INFO  09:35:28,057 - #3 {
+INFO  09:35:28,058 - #25 void
+INFO  09:35:28,059 - #45 main
+INFO  09:35:28,059 - #23 (
+INFO  09:35:28,059 - #24 )
+INFO  09:35:28,061 - #3 {
+INFO  09:35:28,062 - #45 a
+INFO  09:35:28,063 - #37 ++
+INFO  09:35:28,063 - #6 ;
+INFO  09:35:28,063 - #45 b
+INFO  09:35:28,063 - #7 =
+INFO  09:35:28,063 - #46 3
+INFO  09:35:28,119 - #6 ;
+INFO  09:35:28,211 - #4 }
+INFO  09:35:28,211 - #4 }
+INFO  09:35:28,217 - Program(
+ Kaca
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnce(
+       pi
+        SquareOnceEpsilon(
+        ) [SquareOnceEpsilon]
+      ) [VarDeclIdentOnce]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclList]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementInc(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+            ) [DesignatorStatementInc]
+          ) [StatementDes]
+        ) [StatementListRec]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             b
+            ) [DesignatorVar]
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsNumber(
+                         3
+                        ) [FactorOptionsNumber]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [Program]
+INFO  09:35:28,218 - ===================================
+INFO  09:35:28,218 - Parsiranje je uspesno zavrseno

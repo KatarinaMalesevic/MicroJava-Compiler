@@ -1,0 +1,117 @@
+INFO  12:18:01,077 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:18:01,142 - #2 program
+INFO  12:18:01,143 - #45 Kaca
+INFO  12:18:01,143 - #3 {
+INFO  12:18:01,144 - #25 void
+INFO  12:18:01,144 - #45 main
+INFO  12:18:01,144 - #23 (
+INFO  12:18:01,144 - #24 )
+INFO  12:18:01,145 - #3 {
+INFO  12:18:01,146 - #45 a
+INFO  12:18:01,147 - #7 =
+INFO  12:18:01,147 - #45 b
+INFO  12:18:01,147 - #6 ;
+INFO  12:18:01,148 - #4 }
+INFO  12:18:01,149 - #45 int
+INFO  12:18:01,149 - #45 f
+INFO  12:18:01,150 - #23 (
+INFO  12:18:01,150 - #24 )
+INFO  12:18:01,150 - #3 {
+INFO  12:18:01,150 - #30 return
+INFO  12:18:01,150 - #47 1
+INFO  12:18:01,150 - #6 ;
+INFO  12:18:01,150 - #4 }
+INFO  12:18:01,151 - #4 }
+INFO  12:18:01,156 - ProgramOk(
+  ProgramName(
+   Kaca
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListRec(
+      MethodDeclListEpsilon(
+      ) [MethodDeclListEpsilon]
+      MethodDecl(
+        MethodRetAndNameVoid(
+         main
+        ) [MethodRetAndNameVoid]
+        FormParsListEpsilon(
+        ) [FormParsListEpsilon]
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        StatementListRec(
+          StatementListEpsilon(
+          ) [StatementListEpsilon]
+          StatementDes(
+            DesignatorStatementAssign(
+              DesignatorVar(
+               a
+              ) [DesignatorVar]
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsDesignator(
+                            DesignatorVar(
+                             b
+                            ) [DesignatorVar]
+                          ) [FactorOptionsDesignator]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+            ) [DesignatorStatementAssign]
+          ) [StatementDes]
+        ) [StatementListRec]
+      ) [MethodDecl]
+    ) [MethodDeclListRec]
+    MethodDecl(
+      MethodRetAndNameType(
+        Type(
+         int
+        ) [Type]
+       f
+      ) [MethodRetAndNameType]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementReturn(
+          ExprOnceYes(
+            ExprSimple(
+              SimpleExprTerm(
+                AddopTermListE(
+                  Term(
+                    MulopFactorListE(
+                      Factor(
+                        UnaryEpsilon(
+                        ) [UnaryEpsilon]
+                        FactorOptionsBool(
+                         1
+                        ) [FactorOptionsBool]
+                      ) [Factor]
+                    ) [MulopFactorListE]
+                  ) [Term]
+                ) [AddopTermListE]
+              ) [SimpleExprTerm]
+            ) [ExprSimple]
+          ) [ExprOnceYes]
+        ) [StatementReturn]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  12:18:01,157 - ===================================
+INFO  12:18:01,164 - Hello program na liniji 1
+INFO  12:18:01,164 - ===================================
+INFO  12:18:01,164 - Parsiranje je uspesno zavrseno

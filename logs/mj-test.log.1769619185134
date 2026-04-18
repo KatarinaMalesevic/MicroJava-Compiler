@@ -1,0 +1,293 @@
+INFO  17:50:33,919 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:50:33,966 - #2 program
+INFO  17:50:33,966 - #45 testRecoveryAll
+INFO  17:50:33,966 - #45 int
+INFO  17:50:33,967 - #45 a
+INFO  17:50:33,968 - #8 ,
+INFO  17:50:33,970 - #8 ,
+ERROR 17:50:33,970 - 
+Sintaksna greska na liniji 4
+INFO  17:50:33,970 - #45 b
+INFO  17:50:33,970 - #6 ;
+INFO  17:50:33,970 - #45 int
+ERROR 17:50:33,970 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  17:50:33,972 - #8 ,
+ERROR 17:50:33,972 - 
+Sintaksna greska na liniji 7
+INFO  17:50:33,972 - #45 c
+INFO  17:50:33,972 - #6 ;
+INFO  17:50:33,973 - #45 int
+INFO  17:50:33,973 - #46 123
+INFO  17:50:33,973 - #6 ;
+INFO  17:50:33,974 - #45 int
+INFO  17:50:33,974 - #45 niz
+INFO  17:50:33,974 - #20 [
+ERROR 17:50:33,974 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  17:50:33,976 - #6 ;
+ERROR 17:50:33,976 - 
+Sintaksna greska na liniji 13
+INFO  17:50:33,976 - #22 enum
+INFO  17:50:33,976 - #45 E
+INFO  17:50:33,976 - #3 {
+ERROR 17:50:33,976 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  17:50:33,976 - #45 A
+INFO  17:50:33,976 - #8 ,
+INFO  17:50:33,977 - #8 ,
+ERROR 17:50:33,977 - 
+Sintaksna greska na liniji 17
+INFO  17:50:33,977 - #45 B
+INFO  17:50:33,978 - #8 ,
+INFO  17:50:33,978 - #45 C
+INFO  17:50:33,978 - #7 =
+INFO  17:50:33,978 - #8 ,
+INFO  17:50:33,978 - #45 D
+INFO  17:50:33,978 - #4 }
+INFO  17:50:33,978 - #5 const
+INFO  17:50:33,978 - #45 int
+INFO  17:50:33,978 - #45 x
+INFO  17:50:33,978 - #7 =
+INFO  17:50:33,978 - #6 ;
+INFO  17:50:33,978 - #5 const
+INFO  17:50:33,978 - #45 int
+INFO  17:50:33,978 - #8 ,
+ERROR 17:50:33,978 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+ERROR 17:50:33,978 - 
+Sintaksna greska na liniji 24
+INFO  17:50:33,978 - #45 y
+INFO  17:50:33,978 - #7 =
+INFO  17:50:33,979 - #46 5
+INFO  17:50:33,979 - #6 ;
+INFO  17:50:33,979 - #3 {
+INFO  17:50:33,979 - #25 void
+INFO  17:50:33,979 - #45 f
+ERROR 17:50:33,979 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  17:50:33,979 - #23 (
+INFO  17:50:33,979 - #45 int
+INFO  17:50:33,979 - #45 x
+INFO  17:50:33,979 - #8 ,
+INFO  17:50:33,979 - #8 ,
+ERROR 17:50:33,979 - 
+Sintaksna greska na liniji 31
+INFO  17:50:33,980 - #45 int
+INFO  17:50:33,980 - #45 y
+INFO  17:50:33,980 - #8 ,
+ERROR 17:50:33,980 - Oporavak: greska u formalnim parametrima, preskacem do ',' ili ')'
+INFO  17:50:33,981 - #45 int
+INFO  17:50:33,981 - #8 ,
+ERROR 17:50:33,981 - 
+Sintaksna greska na liniji 31
+INFO  17:50:33,981 - #45 bool
+INFO  17:50:33,981 - #45 b
+INFO  17:50:33,981 - #24 )
+ERROR 17:50:33,981 - Oporavak: greska u formalnim parametrima, preskacem do ',' ili ')'
+INFO  17:50:33,982 - #3 {
+INFO  17:50:33,983 - #45 a
+INFO  17:50:33,984 - #7 =
+INFO  17:50:33,984 - #6 ;
+ERROR 17:50:33,984 - 
+Sintaksna greska na liniji 34
+INFO  17:50:33,984 - #45 b
+INFO  17:50:33,984 - #7 =
+INFO  17:50:33,984 - #9 *
+ERROR 17:50:33,984 - Oporavak: greska u dodeli, preskacem do ';'
+ERROR 17:50:33,985 - 
+Sintaksna greska na liniji 35
+INFO  17:50:33,985 - #6 ;
+INFO  17:50:33,985 - #45 c
+INFO  17:50:33,985 - #7 =
+INFO  17:50:33,985 - #46 1
+ERROR 17:50:33,985 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:50:33,986 - #18 +
+INFO  17:50:33,988 - #6 ;
+ERROR 17:50:33,988 - 
+Sintaksna greska na liniji 36
+INFO  17:50:33,988 - #45 d
+INFO  17:50:33,988 - #7 =
+INFO  17:50:33,989 - #23 (
+ERROR 17:50:33,989 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:50:33,989 - #46 5
+INFO  17:50:33,989 - #9 *
+INFO  17:50:33,991 - #24 )
+ERROR 17:50:33,991 - 
+Sintaksna greska na liniji 37
+INFO  17:50:33,991 - #6 ;
+INFO  17:50:33,991 - #26 if
+INFO  17:50:33,991 - #23 (
+ERROR 17:50:33,991 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:50:33,992 - #45 x
+INFO  17:50:33,992 - #14 >
+INFO  17:50:33,992 - #24 )
+ERROR 17:50:33,992 - 
+Sintaksna greska na liniji 40
+INFO  17:50:33,992 - #32 print
+INFO  17:50:33,992 - #23 (
+INFO  17:50:33,993 - #46 1
+ERROR 17:50:33,993 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  17:50:33,993 - #24 )
+INFO  17:50:33,994 - #6 ;
+INFO  17:50:33,994 - #26 if
+INFO  17:50:33,994 - #23 (
+INFO  17:50:33,995 - #40 &&
+ERROR 17:50:33,995 - 
+Sintaksna greska na liniji 42
+INFO  17:50:33,995 - #45 x
+INFO  17:50:33,995 - #24 )
+INFO  17:50:33,995 - #32 print
+INFO  17:50:33,995 - #23 (
+INFO  17:50:33,995 - #46 2
+ERROR 17:50:33,995 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  17:50:33,995 - #24 )
+INFO  17:50:33,995 - #6 ;
+INFO  17:50:33,995 - #26 if
+INFO  17:50:33,995 - #23 (
+INFO  17:50:33,995 - #45 x
+INFO  17:50:33,995 - #12 ==
+INFO  17:50:33,995 - #46 1
+INFO  17:50:33,996 - #40 &&
+INFO  17:50:33,996 - #24 )
+ERROR 17:50:33,996 - 
+Sintaksna greska na liniji 44
+INFO  17:50:33,997 - #32 print
+INFO  17:50:33,997 - #23 (
+INFO  17:50:33,997 - #46 3
+ERROR 17:50:33,997 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  17:50:33,997 - #24 )
+INFO  17:50:33,997 - #6 ;
+INFO  17:50:33,997 - #26 if
+INFO  17:50:33,997 - #23 (
+INFO  17:50:33,997 - #23 (
+INFO  17:50:33,997 - #45 x
+INFO  17:50:33,997 - #18 +
+INFO  17:50:33,997 - #46 1
+INFO  17:50:33,998 - #24 )
+INFO  17:50:33,998 - #9 *
+INFO  17:50:33,998 - #24 )
+ERROR 17:50:33,998 - 
+Sintaksna greska na liniji 46
+INFO  17:50:33,998 - #32 print
+INFO  17:50:33,998 - #23 (
+INFO  17:50:33,998 - #46 4
+ERROR 17:50:33,998 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  17:50:33,998 - #24 )
+INFO  17:50:33,998 - #6 ;
+INFO  17:50:33,998 - #26 if
+INFO  17:50:33,998 - #23 (
+INFO  17:50:33,998 - #45 x
+INFO  17:50:33,998 - #12 ==
+INFO  17:50:33,999 - #46 1
+INFO  17:50:33,999 - #24 )
+INFO  17:50:33,999 - #26 if
+INFO  17:50:33,999 - #23 (
+INFO  17:50:33,999 - #45 y
+INFO  17:50:33,999 - #12 ==
+INFO  17:50:34,000 - #46 2
+INFO  17:50:34,000 - #24 )
+INFO  17:50:34,000 - #32 print
+INFO  17:50:34,000 - #23 (
+INFO  17:50:34,000 - #46 5
+INFO  17:50:34,000 - #24 )
+INFO  17:50:34,000 - #6 ;
+INFO  17:50:34,000 - #27 else
+INFO  17:50:34,000 - #32 print
+INFO  17:50:34,000 - #23 (
+INFO  17:50:34,000 - #46 6
+INFO  17:50:34,000 - #24 )
+INFO  17:50:34,000 - #6 ;
+INFO  17:50:34,000 - #31 read
+INFO  17:50:34,000 - #23 (
+INFO  17:50:34,000 - #24 )
+ERROR 17:50:34,000 - 
+Sintaksna greska na liniji 56
+INFO  17:50:34,000 - #6 ;
+INFO  17:50:34,000 - #31 read
+INFO  17:50:34,000 - #23 (
+INFO  17:50:34,000 - #8 ,
+ERROR 17:50:34,000 - Oporavak: greska u dodeli, preskacem do ';'
+ERROR 17:50:34,001 - 
+Sintaksna greska na liniji 57
+INFO  17:50:34,001 - #24 )
+INFO  17:50:34,001 - #6 ;
+INFO  17:50:34,001 - #32 print
+INFO  17:50:34,001 - #23 (
+INFO  17:50:34,001 - #8 ,
+ERROR 17:50:34,001 - Oporavak: greska u dodeli, preskacem do ';'
+ERROR 17:50:34,001 - 
+Sintaksna greska na liniji 58
+INFO  17:50:34,001 - #24 )
+INFO  17:50:34,001 - #6 ;
+INFO  17:50:34,001 - #32 print
+INFO  17:50:34,001 - #23 (
+ERROR 17:50:34,001 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:50:34,001 - #45 x
+INFO  17:50:34,001 - #18 +
+INFO  17:50:34,001 - #24 )
+ERROR 17:50:34,001 - 
+Sintaksna greska na liniji 59
+INFO  17:50:34,001 - #6 ;
+INFO  17:50:34,001 - #34 for
+INFO  17:50:34,002 - #23 (
+ERROR 17:50:34,002 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  17:50:34,002 - #45 i
+INFO  17:50:34,002 - #7 =
+INFO  17:50:34,002 - #6 ;
+ERROR 17:50:34,002 - 
+Sintaksna greska na liniji 62
+INFO  17:50:34,002 - #45 i
+INFO  17:50:34,002 - #16 <
+INFO  17:50:34,002 - #6 ;
+ERROR 17:50:34,002 - Oporavak: greska u dodeli, preskacem do ';'
+ERROR 17:50:34,002 - 
+Sintaksna greska na liniji 62
+INFO  17:50:34,002 - #45 i
+INFO  17:50:34,002 - #37 ++
+INFO  17:50:34,002 - #24 )
+ERROR 17:50:34,002 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  17:50:34,002 - #32 print
+INFO  17:50:34,002 - #23 (
+INFO  17:50:34,002 - #45 i
+INFO  17:50:34,002 - #24 )
+INFO  17:50:34,002 - #6 ;
+INFO  17:50:34,002 - #34 for
+INFO  17:50:34,002 - #23 (
+INFO  17:50:34,002 - #6 ;
+INFO  17:50:34,003 - #6 ;
+INFO  17:50:34,003 - #24 )
+INFO  17:50:34,003 - #32 print
+INFO  17:50:34,003 - #23 (
+INFO  17:50:34,004 - #46 0
+INFO  17:50:34,004 - #24 )
+INFO  17:50:34,004 - #6 ;
+INFO  17:50:34,004 - #33 switch
+INFO  17:50:34,004 - #23 (
+INFO  17:50:34,004 - #45 x
+INFO  17:50:34,004 - #24 )
+INFO  17:50:34,004 - #3 {
+INFO  17:50:34,004 - #35 case
+INFO  17:50:34,005 - #36 :
+ERROR 17:50:34,005 - 
+Sintaksna greska na liniji 70
+INFO  17:50:34,005 - #32 print
+INFO  17:50:34,005 - #23 (
+INFO  17:50:34,005 - #46 1
+INFO  17:50:34,006 - #24 )
+INFO  17:50:34,006 - #6 ;
+INFO  17:50:34,006 - #35 case
+INFO  17:50:34,006 - #46 2
+INFO  17:50:34,006 - #32 print
+INFO  17:50:34,006 - #23 (
+INFO  17:50:34,006 - #46 2
+INFO  17:50:34,006 - #24 )
+INFO  17:50:34,006 - #6 ;
+INFO  17:50:34,006 - #35 case
+INFO  17:50:34,006 - #46 3
+INFO  17:50:34,006 - #36 :
+INFO  17:50:34,006 - #32 print
+INFO  17:50:34,006 - #23 (
+INFO  17:50:34,007 - #24 )
+INFO  17:50:34,007 - #6 ;
+INFO  17:50:34,007 - #4 }
+INFO  17:50:34,007 - #30 return
+INFO  17:50:34,007 - #6 ;
+INFO  17:50:34,007 - #4 }
+INFO  17:50:34,007 - #4 }
+ERROR 17:50:34,007 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 86

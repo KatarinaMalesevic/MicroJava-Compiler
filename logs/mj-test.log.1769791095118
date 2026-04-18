@@ -1,0 +1,88 @@
+INFO  17:37:46,362 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:37:46,408 - #2 program
+INFO  17:37:46,409 - #45 P
+INFO  17:37:46,409 - #22 enum
+INFO  17:37:46,410 - #45 X
+INFO  17:37:46,410 - #3 {
+INFO  17:37:46,410 - #45 A
+INFO  17:37:46,412 - #7 =
+INFO  17:37:46,412 - #46 3
+INFO  17:37:46,412 - #8 ,
+INFO  17:37:46,413 - #45 B
+INFO  17:37:46,413 - #8 ,
+INFO  17:37:46,413 - #45 C
+INFO  17:37:46,413 - #7 =
+INFO  17:37:46,414 - #46 1
+INFO  17:37:46,414 - #8 ,
+INFO  17:37:46,414 - #45 D
+INFO  17:37:46,414 - #4 }
+INFO  17:37:46,414 - #3 {
+INFO  17:37:46,414 - #25 void
+INFO  17:37:46,415 - #45 main
+INFO  17:37:46,415 - #23 (
+INFO  17:37:46,415 - #24 )
+INFO  17:37:46,415 - #3 {
+INFO  17:37:46,416 - #4 }
+INFO  17:37:46,416 - #4 }
+INFO  17:37:46,419 - ProgramOk(
+  ProgramName(
+   P
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    EnumDeclList(
+      EnumStart(
+       X
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       A
+        EnumEqualNumTrue(
+         3
+        ) [EnumEqualNumTrue]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreComma(
+          EnumDeclIdentMoreComma(
+            EnumDeclIdentMoreEpsilon(
+            ) [EnumDeclIdentMoreEpsilon]
+            EnumDeclIdentOnce(
+             B
+              EnumEqualNumEpsilon(
+              ) [EnumEqualNumEpsilon]
+            ) [EnumDeclIdentOnce]
+          ) [EnumDeclIdentMoreComma]
+          EnumDeclIdentOnce(
+           C
+            EnumEqualNumTrue(
+             1
+            ) [EnumEqualNumTrue]
+          ) [EnumDeclIdentOnce]
+        ) [EnumDeclIdentMoreComma]
+        EnumDeclIdentOnce(
+         D
+          EnumEqualNumEpsilon(
+          ) [EnumEqualNumEpsilon]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  17:37:46,419 - ===================================
+INFO  17:37:46,425 - ===================================
+INFO  17:37:46,426 - Parsiranje je uspesno zavrseno

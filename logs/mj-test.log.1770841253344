@@ -1,0 +1,67 @@
+INFO  21:14:43,540 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:14:43,596 - #2 program
+INFO  21:14:43,597 - #45 test302
+INFO  21:14:43,597 - #22 enum
+INFO  21:14:43,597 - #45 Kaca
+INFO  21:14:43,597 - #3 {
+INFO  21:14:43,597 - #45 NULA
+INFO  21:14:43,599 - #8 ,
+INFO  21:14:43,600 - #45 PET
+INFO  21:14:43,600 - #7 =
+INFO  21:14:43,600 - #46 5
+INFO  21:14:43,600 - #4 }
+INFO  21:14:43,600 - #3 {
+INFO  21:14:43,601 - #25 void
+INFO  21:14:43,601 - #45 main
+INFO  21:14:43,602 - #23 (
+INFO  21:14:43,602 - #24 )
+INFO  21:14:43,602 - #3 {
+INFO  21:14:43,603 - #4 }
+INFO  21:14:43,604 - #4 }
+INFO  21:14:43,607 - ProgramOk(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConstVarEnumDeclListEnum(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    EnumDeclList(
+      EnumStart(
+       Kaca
+      ) [EnumStart]
+      EnumDeclIdentOnce(
+       NULA
+        EnumEqualNumEpsilon(
+        ) [EnumEqualNumEpsilon]
+      ) [EnumDeclIdentOnce]
+      EnumDeclIdentMoreComma(
+        EnumDeclIdentMoreEpsilon(
+        ) [EnumDeclIdentMoreEpsilon]
+        EnumDeclIdentOnce(
+         PET
+          EnumEqualNumTrue(
+           5
+          ) [EnumEqualNumTrue]
+        ) [EnumDeclIdentOnce]
+      ) [EnumDeclIdentMoreComma]
+    ) [EnumDeclList]
+  ) [ConstVarEnumDeclListEnum]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  21:14:43,607 - ===================================
+INFO  21:14:43,613 - ===================================
+INFO  21:14:43,619 - Parsiranje je uspesno zavrseno

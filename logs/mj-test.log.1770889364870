@@ -1,0 +1,87 @@
+INFO  10:42:22,562 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  10:42:22,616 - #2 program
+INFO  10:42:22,616 - #45 test302
+INFO  10:42:22,616 - #45 int
+INFO  10:42:22,617 - #45 a
+INFO  10:42:22,617 - #20 [
+INFO  10:42:22,617 - #21 ]
+INFO  10:42:22,617 - #6 ;
+INFO  10:42:22,618 - #3 {
+INFO  10:42:22,618 - #25 void
+INFO  10:42:22,618 - #45 main
+INFO  10:42:22,618 - #23 (
+INFO  10:42:22,620 - #24 )
+INFO  10:42:22,621 - #45 int
+INFO  10:42:22,621 - #45 m
+INFO  10:42:22,621 - #6 ;
+INFO  10:42:22,621 - #3 {
+INFO  10:42:22,621 - #45 m
+INFO  10:42:22,622 - #7 =
+INFO  10:42:22,622 - #46 5
+INFO  10:42:22,624 - #37 ++
+ERROR 10:42:22,624 - 
+Sintaksna greska na liniji 8
+INFO  10:42:22,624 - #6 ;
+INFO  10:42:22,624 - #4 }
+INFO  10:42:22,624 - #4 }
+ERROR 10:42:22,625 - Oporavak: greska u dodeli, preskacem do ';'
+INFO  10:42:22,651 - ProgramOk(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceArray(
+       a
+      ) [VarDeclIdentOnceArray]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceVar(
+           m
+          ) [VarDeclIdentOnceVar]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementAssign(
+            DesignatorVar(
+             m
+            ) [DesignatorVar]
+            Expr(
+              ExprOptionsError(
+              ) [ExprOptionsError]
+            ) [Expr]
+          ) [DesignatorStatementAssign]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  10:42:22,651 - ===================================

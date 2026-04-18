@@ -1,0 +1,54 @@
+INFO  09:22:17,551 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  09:22:19,387 - #2 program
+INFO  09:22:19,388 - #45 Kaca
+INFO  09:22:19,388 - #5 const
+INFO  09:22:19,403 - #45 int
+INFO  09:22:19,403 - #45 pi
+INFO  09:22:19,421 - #7 =
+INFO  09:22:19,421 - #46 3
+INFO  09:22:19,421 - #6 ;
+INFO  09:22:19,458 - #3 {
+INFO  09:22:19,478 - #25 void
+INFO  09:22:19,491 - #45 main
+INFO  09:22:19,492 - #23 (
+INFO  09:22:19,492 - #24 )
+INFO  09:22:19,507 - #3 {
+INFO  09:22:19,522 - #4 }
+INFO  09:22:19,536 - #4 }
+INFO  09:22:19,555 - Program(
+ Kaca
+  ConstVarEnumDeclListConst(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        ConstTypeNum(
+         3
+        ) [ConstTypeNum]
+      ) [ConstDecl]
+      ConstDeclMoreEpsilon(
+      ) [ConstDeclMoreEpsilon]
+    ) [ConstDeclList]
+  ) [ConstVarEnumDeclListConst]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListEpsilon(
+      ) [StatementListEpsilon]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [Program]
+INFO  09:22:19,555 - ===================================
+INFO  09:22:19,555 - Parsiranje je uspesno zavrseno

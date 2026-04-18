@@ -1,0 +1,50 @@
+INFO  16:30:20,495 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  16:30:20,536 - #2 program
+INFO  16:30:20,536 - #45 testRecoveryOK
+INFO  16:30:20,536 - #45 int
+INFO  16:30:20,538 - #45 a
+INFO  16:30:20,539 - #8 ,
+INFO  16:30:20,540 - #8 ,
+ERROR 16:30:20,540 - 
+Sintaksna greska na liniji 4
+INFO  16:30:20,542 - #45 b
+INFO  16:30:20,542 - #6 ;
+INFO  16:30:20,542 - #45 int
+ERROR 16:30:20,543 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ',' ili ';'
+INFO  16:30:20,544 - #8 ,
+ERROR 16:30:20,544 - 
+Sintaksna greska na liniji 7
+INFO  16:30:20,544 - #45 c
+INFO  16:30:20,544 - #6 ;
+INFO  16:30:20,544 - #5 const
+INFO  16:30:20,544 - #45 int
+INFO  16:30:20,544 - #45 x
+ERROR 16:30:20,544 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  16:30:20,545 - #7 =
+INFO  16:30:20,545 - #6 ;
+ERROR 16:30:20,545 - 
+Sintaksna greska na liniji 10
+INFO  16:30:20,545 - #3 {
+INFO  16:30:20,545 - #25 void
+INFO  16:30:20,545 - #45 f
+ERROR 16:30:20,545 - Oporavak: greska u deklaraciji globalne promenljive, preskacem do ';'
+INFO  16:30:20,546 - #23 (
+INFO  16:30:20,546 - #45 int
+INFO  16:30:20,546 - #45 x
+INFO  16:30:20,546 - #8 ,
+INFO  16:30:20,546 - #8 ,
+ERROR 16:30:20,546 - 
+Sintaksna greska na liniji 15
+INFO  16:30:20,546 - #45 int
+INFO  16:30:20,546 - #45 y
+INFO  16:30:20,546 - #24 )
+ERROR 16:30:20,546 - Oporavak: greska u formalnim parametrima, preskacem do ',' ili ')'
+INFO  16:30:20,547 - #3 {
+INFO  16:30:20,547 - #45 a
+INFO  16:30:20,548 - #7 =
+INFO  16:30:20,548 - #6 ;
+ERROR 16:30:20,548 - 
+Sintaksna greska na liniji 18
+INFO  16:30:20,548 - #45 b
+INFO  16:30:20,548 - #7 =
+INFO  16:30:20,548 - #9 *

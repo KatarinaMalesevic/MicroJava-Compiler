@@ -1,0 +1,65 @@
+INFO  12:17:23,820 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:17:23,858 - #2 program
+INFO  12:17:23,858 - #45 test301
+INFO  12:17:23,858 - #3 {
+INFO  12:17:23,860 - #25 void
+INFO  12:17:23,864 - #45 main
+INFO  12:17:23,864 - #23 (
+INFO  12:17:23,864 - #24 )
+INFO  12:17:23,865 - #45 int
+INFO  12:17:23,866 - #45 bodovi
+INFO  12:17:23,866 - #6 ;
+INFO  12:17:23,867 - #3 {
+INFO  12:17:23,867 - #45 bodovi
+INFO  12:17:23,869 - #7 =
+INFO  12:17:23,869 - #9 *
+ERROR 12:17:23,869 - 
+Sintaksna greska na liniji 12
+INFO  12:17:23,869 - #6 ;
+INFO  12:17:23,869 - #4 }
+INFO  12:17:23,870 - #4 }
+ERROR 12:17:23,874 - Oporavak od greske u DS. Linija: 1
+INFO  12:17:23,878 - Program(
+  ProgramName(
+   test301
+  ) [ProgramName]
+  ConstVarEnumDeclListEpsilon(
+  ) [ConstVarEnumDeclListEpsilon]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodRec(
+        VarDeclListForMethodEpsilon(
+        ) [VarDeclListForMethodEpsilon]
+        VarDeclListYes(
+          Type(
+           int
+          ) [Type]
+          VarDeclIdentOnceYes(
+           bodovi
+            SquareOnceEpsilon(
+            ) [SquareOnceEpsilon]
+          ) [VarDeclIdentOnceYes]
+          VarDeclIdentMoreEpsilon(
+          ) [VarDeclIdentMoreEpsilon]
+        ) [VarDeclListYes]
+      ) [VarDeclListForMethodRec]
+      StatementListRec(
+        StatementListEpsilon(
+        ) [StatementListEpsilon]
+        StatementDes(
+          DesignatorStatementError(
+          ) [DesignatorStatementError]
+        ) [StatementDes]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [Program]
+INFO  12:17:23,879 - ===================================
+INFO  12:17:23,879 - Parsiranje NIJE uspesno zavrseno

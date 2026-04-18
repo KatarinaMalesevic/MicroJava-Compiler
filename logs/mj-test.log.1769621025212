@@ -1,0 +1,208 @@
+INFO  18:23:34,951 - Compiling source file: C:\Users\Kaca\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:23:34,993 - #2 program
+INFO  18:23:34,993 - #45 TestIf
+INFO  18:23:34,993 - #45 int
+INFO  18:23:34,994 - #45 x
+INFO  18:23:34,995 - #6 ;
+INFO  18:23:34,997 - #3 {
+INFO  18:23:34,997 - #25 void
+INFO  18:23:34,997 - #45 main
+INFO  18:23:34,997 - #23 (
+INFO  18:23:34,998 - #24 )
+INFO  18:23:34,998 - #3 {
+INFO  18:23:34,998 - #26 if
+INFO  18:23:34,998 - #23 (
+INFO  18:23:34,999 - #45 x
+INFO  18:23:34,999 - #14 >
+INFO  18:23:35,000 - #24 )
+ERROR 18:23:35,000 - 
+Sintaksna greska na liniji 8
+INFO  18:23:35,000 - #32 print
+INFO  18:23:35,000 - #23 (
+INFO  18:23:35,000 - #46 1
+ERROR 18:23:35,001 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  18:23:35,002 - #24 )
+INFO  18:23:35,003 - #6 ;
+INFO  18:23:35,003 - #26 if
+INFO  18:23:35,004 - #23 (
+INFO  18:23:35,004 - #40 &&
+ERROR 18:23:35,004 - 
+Sintaksna greska na liniji 10
+INFO  18:23:35,005 - #45 x
+INFO  18:23:35,005 - #24 )
+INFO  18:23:35,005 - #32 print
+INFO  18:23:35,005 - #23 (
+INFO  18:23:35,005 - #46 2
+ERROR 18:23:35,005 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  18:23:35,005 - #24 )
+INFO  18:23:35,005 - #6 ;
+INFO  18:23:35,005 - #26 if
+INFO  18:23:35,005 - #23 (
+INFO  18:23:35,005 - #45 x
+INFO  18:23:35,005 - #12 ==
+INFO  18:23:35,005 - #46 1
+INFO  18:23:35,006 - #40 &&
+INFO  18:23:35,006 - #24 )
+ERROR 18:23:35,006 - 
+Sintaksna greska na liniji 12
+INFO  18:23:35,006 - #32 print
+INFO  18:23:35,006 - #23 (
+INFO  18:23:35,006 - #46 3
+ERROR 18:23:35,007 - Oporavak: greska u if uslovu, preskacem do ')'
+INFO  18:23:35,007 - #24 )
+INFO  18:23:35,007 - #6 ;
+INFO  18:23:35,007 - #32 print
+INFO  18:23:35,007 - #23 (
+INFO  18:23:35,007 - #46 4
+INFO  18:23:35,007 - #24 )
+INFO  18:23:35,007 - #6 ;
+INFO  18:23:35,007 - #4 }
+INFO  18:23:35,007 - #4 }
+INFO  18:23:35,011 - ProgramOk(
+  ProgramName(
+   TestIf
+  ) [ProgramName]
+  ConstVarEnumDeclListVar(
+    ConstVarEnumDeclListEpsilon(
+    ) [ConstVarEnumDeclListEpsilon]
+    VarDeclListYes(
+      Type(
+       int
+      ) [Type]
+      VarDeclIdentOnceYes(
+       x
+        SquareOnceEpsilon(
+        ) [SquareOnceEpsilon]
+      ) [VarDeclIdentOnceYes]
+      VarDeclIdentMoreEpsilon(
+      ) [VarDeclIdentMoreEpsilon]
+    ) [VarDeclListYes]
+  ) [ConstVarEnumDeclListVar]
+  MethodDeclListRec(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodRetAndNameVoid(
+       main
+      ) [MethodRetAndNameVoid]
+      FormParsListEpsilon(
+      ) [FormParsListEpsilon]
+      VarDeclListForMethodEpsilon(
+      ) [VarDeclListForMethodEpsilon]
+      StatementListRec(
+        StatementListRec(
+          StatementListRec(
+            StatementListRec(
+              StatementListEpsilon(
+              ) [StatementListEpsilon]
+              StatementIf(
+                ConditionError(
+                ) [ConditionError]
+                StatementPrint(
+                  ExprSimple(
+                    SimpleExprTerm(
+                      AddopTermListE(
+                        Term(
+                          MulopFactorListE(
+                            Factor(
+                              UnaryEpsilon(
+                              ) [UnaryEpsilon]
+                              FactorOptionsNumber(
+                               1
+                              ) [FactorOptionsNumber]
+                            ) [Factor]
+                          ) [MulopFactorListE]
+                        ) [Term]
+                      ) [AddopTermListE]
+                    ) [SimpleExprTerm]
+                  ) [ExprSimple]
+                  NumberOnceEpsilon(
+                  ) [NumberOnceEpsilon]
+                ) [StatementPrint]
+                ElseOnceEpsilon(
+                ) [ElseOnceEpsilon]
+              ) [StatementIf]
+            ) [StatementListRec]
+            StatementIf(
+              ConditionError(
+              ) [ConditionError]
+              StatementPrint(
+                ExprSimple(
+                  SimpleExprTerm(
+                    AddopTermListE(
+                      Term(
+                        MulopFactorListE(
+                          Factor(
+                            UnaryEpsilon(
+                            ) [UnaryEpsilon]
+                            FactorOptionsNumber(
+                             2
+                            ) [FactorOptionsNumber]
+                          ) [Factor]
+                        ) [MulopFactorListE]
+                      ) [Term]
+                    ) [AddopTermListE]
+                  ) [SimpleExprTerm]
+                ) [ExprSimple]
+                NumberOnceEpsilon(
+                ) [NumberOnceEpsilon]
+              ) [StatementPrint]
+              ElseOnceEpsilon(
+              ) [ElseOnceEpsilon]
+            ) [StatementIf]
+          ) [StatementListRec]
+          StatementIf(
+            ConditionError(
+            ) [ConditionError]
+            StatementPrint(
+              ExprSimple(
+                SimpleExprTerm(
+                  AddopTermListE(
+                    Term(
+                      MulopFactorListE(
+                        Factor(
+                          UnaryEpsilon(
+                          ) [UnaryEpsilon]
+                          FactorOptionsNumber(
+                           3
+                          ) [FactorOptionsNumber]
+                        ) [Factor]
+                      ) [MulopFactorListE]
+                    ) [Term]
+                  ) [AddopTermListE]
+                ) [SimpleExprTerm]
+              ) [ExprSimple]
+              NumberOnceEpsilon(
+              ) [NumberOnceEpsilon]
+            ) [StatementPrint]
+            ElseOnceEpsilon(
+            ) [ElseOnceEpsilon]
+          ) [StatementIf]
+        ) [StatementListRec]
+        StatementPrint(
+          ExprSimple(
+            SimpleExprTerm(
+              AddopTermListE(
+                Term(
+                  MulopFactorListE(
+                    Factor(
+                      UnaryEpsilon(
+                      ) [UnaryEpsilon]
+                      FactorOptionsNumber(
+                       4
+                      ) [FactorOptionsNumber]
+                    ) [Factor]
+                  ) [MulopFactorListE]
+                ) [Term]
+              ) [AddopTermListE]
+            ) [SimpleExprTerm]
+          ) [ExprSimple]
+          NumberOnceEpsilon(
+          ) [NumberOnceEpsilon]
+        ) [StatementPrint]
+      ) [StatementListRec]
+    ) [MethodDecl]
+  ) [MethodDeclListRec]
+) [ProgramOk]
+INFO  18:23:35,012 - ===================================
+INFO  18:23:35,012 - Parsiranje NIJE uspesno zavrseno

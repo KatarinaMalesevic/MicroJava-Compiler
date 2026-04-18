@@ -1,0 +1,81 @@
+program T1 {
+  void main() int a; {
+    a = 5;
+    print(a > 3 ? 1 : 0);   // 1
+    print(a < 3 ? 1 : 0);   // 0
+  }
+}
+program T2 {
+  void main() {
+    print(ord('a') < ord('b') ? ord('x') : ord('y'));  // 120
+    print(chr(65) == 'A' ? ord('1') : ord('0'));       // 49
+  }
+}
+program T3 {
+  void main() bool b; {
+    b = true;
+    print(b ? 7 : 9);   // 7
+    b = false;
+    print(b ? 7 : 9);   // 9
+  }
+}program T4 {
+  void main() int a, x; {
+    a = 4;
+    x = (a % 2 == 0 ? 10 : 20) + 3 * (a > 0 ? 2 : 5);
+    print(x); // a=4 => 10 + 3*2 = 16
+  }
+}
+program T5 {
+  void main() int a; {
+    a = 0;
+    print(a < 0 ? 1 : a == 0 ? 2 : 3);     // 2 (testira asocijativnost)
+    print(a < 0 ? 1 : (a == 0 ? 2 : 3));   // 2
+  }
+}
+program T6 {
+  void main() int x; {
+    x = 87;
+    print(x >= 90 ? 5 :
+          x >= 80 ? 4 :
+          x >= 70 ? 3 :
+          x >= 60 ? 2 : 1);  // 4
+  }
+}
+program T7 {
+  void main() int i, s; {
+    s = 0;
+    for(i=0; i<10; i=i+1) {
+      s = s + (i % 2 == 0 ? i : 0); // sabira parne
+    }
+    print(s); // 0+2+4+6+8 = 20
+  }
+}
+program T8 {
+  void main() int a[], b[], x; {
+    a = new int[10];
+    b = new int[3];
+    x = (len(a) > len(b) ? len(a) : len(b));
+    print(x); // 10
+  }
+}
+program T9 {
+  void main() int x, y; {
+    x = 5; y = 2;
+    print(x*y + 3 > 20 ? (x*x - y*y) : (x + y*10)); // 5*2+3=13 -> false -> 5+20=25
+  }
+}
+program T11 {
+  void main() int a, b; {
+    a = 3; b = 7;
+    print( (a < b ? a+1 : a-1) > 3 ? 100 : 200 ); // (3<7 -> 4) >3 true -> 100
+  }
+}
+program T13 {
+  void main() int a, b, mn, mx; {
+    a = 12; b = -4;
+    mn = (a < b ? a : b);
+    mx = (a > b ? a : b);
+    print(mn); // -4
+    print(mx); // 12
+  }
+}
